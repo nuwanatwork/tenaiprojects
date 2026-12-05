@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-12-03T18:17:53-07:00",
+    "operation": "Future value",
+    "inputs": {
+      "present_value": "50000.0",
+      "rate": "5.0",
+      "time": "10.0"
+    },
+    "result": "Result: 81444.73"
+  },
+  {
+    "timestamp": "2026-12-03T18:17:27-07:00",
+    "operation": "Loan payment",
+    "inputs": {
+      "principal": "600000.0",
+      "rate": "4.0",
+      "time": "5.0"
+    },
+    "result": "Monthly payment: 11049.91"
+  }
+]

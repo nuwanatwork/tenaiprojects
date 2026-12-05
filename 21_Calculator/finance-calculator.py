@@ -1,8 +1,13 @@
 import calendar
+import json
 import math
 import tkinter as tk
-from datetime import date
+from datetime import date, datetime
+from pathlib import Path
 from tkinter import messagebox, ttk
+
+
+HISTORY_FILE = Path(__file__).with_name("calculator_history.json")
 
 
 class FinanceCalculator:
@@ -205,6 +210,7 @@ class FinanceCalculatorApp:
         self.root = root
         self.calculator = FinanceCalculator()
         self.entries = {}
+        self.history = self.load_history()
 
         root.title("Finance Calculator")
         root.minsize(420, 360)
@@ -246,8 +252,93 @@ class FinanceCalculatorApp:
         buttons.grid(row=5, column=0, columnspan=2, sticky="e")
         ttk.Button(buttons, text="Clear", command=self.clear).grid(row=0, column=0, padx=(0, 8))
         ttk.Button(buttons, text="Calculate", command=self.calculate).grid(row=0, column=1)
+        ttk.Button(buttons, text="History", command=self.show_history).grid(
+            row=0, column=2, padx=(8, 0)
+        )
 
         self.render_fields()
+
+    def load_history(self):
+        try:
+            with HISTORY_FILE.open("r", encoding="utf-8") as history_file:
+                history = json.load(history_file)
+        except FileNotFoundError:
+            return []
+        except (OSError, ValueError) as error:
+            messagebox.showerror("Unable to load history", str(error), parent=self.root)
+            return []
+
+        if not isinstance(history, list) or any(
+            not isinstance(record, dict)
+            or not all(isinstance(record.get(key), str) for key in ("timestamp", "operation", "result"))
+            or not isinstance(record.get("inputs"), dict)
+            or not all(
+                isinstance(key, str) and isinstance(value, str)
+                for key, value in record["inputs"].items()
+            )
+            for record in history
+        ):
+            messagebox.showerror(
+                "Unable to load history",
+                "The history file contains invalid data.",
+                parent=self.root,
+            )
+            return []
+
+        return history
+
+    def record_history(self, values):
+        record = {
+            "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
+            "operation": self.operation.get(),
+            "inputs": {key: str(value) for key, value in values.items()},
+            "result": self.result.get(),
+        }
+        self.history.insert(0, record)
+
+        try:
+            with HISTORY_FILE.open("w", encoding="utf-8") as history_file:
+                json.dump(self.history, history_file, indent=2)
+        except OSError as error:
+            messagebox.showerror("Unable to save history", str(error), parent=self.root)
+
+    def show_history(self):
+        window = tk.Toplevel(self.root)
+        window.title("Calculation History")
+        window.geometry("900x320")
+        window.columnconfigure(0, weight=1)
+        window.rowconfigure(0, weight=1)
+
+        columns = ("timestamp", "operation", "inputs", "result")
+        tree = ttk.Treeview(window, columns=columns, show="headings")
+        tree.heading("timestamp", text="Time")
+        tree.heading("operation", text="Calculation")
+        tree.heading("inputs", text="Inputs")
+        tree.heading("result", text="Result")
+        tree.column("timestamp", width=160, stretch=False)
+        tree.column("operation", width=150, stretch=False)
+        tree.column("inputs", width=300)
+        tree.column("result", width=180, stretch=False)
+        tree.grid(row=0, column=0, sticky="nsew", padx=(10, 0), pady=10)
+
+        scrollbar = ttk.Scrollbar(window, orient="vertical", command=tree.yview)
+        scrollbar.grid(row=0, column=1, sticky="ns", padx=(0, 10), pady=10)
+        tree.configure(yscrollcommand=scrollbar.set)
+
+        for record in self.history:
+            inputs = ", ".join(
+                "{}={}".format(key, value) for key, value in record["inputs"].items()
+            )
+            tree.insert(
+                "",
+                "end",
+                values=(
+                    record["timestamp"],
+                    record["operation"],
+                    inputs,
+                    record["result"],
+                ),
+            )
 
     def render_fields(self, _event=None):
         for child in self.fields_frame.winfo_children():
@@ -306,6 +397,8 @@ class FinanceCalculatorApp:
             self.result.set("Monthly payment: {:.2f}".format(result))
         else:
             self.result.set("Result: {:.2f}".format(result))
+
+        self.record_history(values)
 
     def clear(self):
         for entry in self.entries.values():

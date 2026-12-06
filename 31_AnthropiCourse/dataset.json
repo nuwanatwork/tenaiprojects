@@ -1,0 +1,306 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian, gluten-free"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks per day",
+      "Meals are high in protein and fiber",
+      "Include a source of omega-3 fatty acids",
+      "Daily caloric intake is 2500 calories"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with dietary restrictions (e.g. vegetarian, gluten-free)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Include 3 main meals and 2 snacks per day",
+      "Consume at least 1.6 grams of protein per kilogram of body weight",
+      "Limit daily carbohydrate intake to 200g",
+      "Drink at least 2 liters of water per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with specific nutritional goals (e.g. weight loss, muscle gain)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 5-6 main meals and 2-3 snacks per day",
+      "Includes a balanced mix of protein, complex carbohydrates, and healthy fats",
+      "Meals should be high in fiber and low in added sugars",
+      "Snacks should be nutrient-dense and easy to consume on-the-go"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athlete's personal preferences (e.g. food allergies, dislikes)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Total daily caloric intake should be 2500 calories or less",
+      "The meal plan should include at least 3 main meals and 2 snacks",
+      "All meals should be balanced with a mix of protein, complex carbohydrates, and healthy fats",
+      "The meal plan should be tailored to the athlete's specific macronutrient needs"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with limited caloric intake"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks per day",
+      "Total daily protein intake is 170g",
+      "Breakfast should be high in complex carbohydrates",
+      "Lunch should be high in lean protein"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with high-protein requirement"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Include 3-4 main meals and 2-3 snacks per day",
+      "Incorporate complex carbohydrates such as whole grains, fruits, and vegetables",
+      "Include lean protein sources such as legumes, tofu, and nuts",
+      "Limit processed foods and added sugars"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with complex carbohydrate needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "gluten-free, dairy-free"
+    },
+    "solution_criteria": [
+      "Plan includes at least 3 balanced meals per day",
+      "Meals should be gluten-free and dairy-free",
+      "Total daily caloric intake should be 2000-2500",
+      "Include at least 1 source of protein and 1 source of complex carbohydrates in each meal"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes with specific dietary needs (e.g. celiac disease)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "muscle gain",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 1.6-2.2 grams of protein per kilogram of body weight",
+      "Includes complex carbohydrates for sustained energy",
+      "Incorporates healthy fats for hormone regulation",
+      "Provides 1.5-2.0 grams of fiber per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring specific supplements"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Provide a balanced meal plan with at least 3 main meals and 2 snacks",
+      "Include a variety of protein sources such as legumes, nuts, and seeds",
+      "Ensure adequate hydration by including at least 8 cups of water per day",
+      "Limit processed foods and added sugars"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes with food aversions or dislikes"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks per day",
+      "Includes a balanced mix of protein, complex carbohydrates, and healthy fats",
+      "Meals should be prepared in advance to save time during competition",
+      "Should be easy to transport and consume on-the-go"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes with specific cultural or regional dietary preferences"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "lose 5kg",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks per day",
+      "Total daily caloric intake is 2500 calories",
+      "At least 1.6 grams of protein per kilogram of body weight",
+      "Include 5 servings of fruits and vegetables per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes with certain health conditions (e.g. diabetes, kidney disease)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "low-sodium diet"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks",
+      "Total daily sodium intake is less than 2300mg",
+      "Includes at least 5 servings of fruits and vegetables",
+      "Breakfast is within 30 minutes of waking up"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring low-sodium diet"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "lose 5kg in 30 days",
+      "restrictions": "no added sugars, dairy-free"
+    },
+    "solution_criteria": [
+      "Include 3 main meals and 2 snacks per day",
+      "Consume at least 1.6g of protein per kilogram of body weight",
+      "Limit daily carbohydrate intake to 200g",
+      "Drink at least 2 liters of water per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring low-sugar diet"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Include at least 3 high-fiber food groups",
+      "Provide a balanced macronutrient distribution",
+      "Include 2 protein sources",
+      "Limit daily caloric intake to 2500"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring high-fiber diet"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "lose 5kg",
+      "restrictions": "low-fat diet"
+    },
+    "solution_criteria": [
+      "Include 3 main meals and 2 snacks per day",
+      "Use lean protein sources (chicken, fish, tofu)",
+      "Incorporate 5 servings of fruits and vegetables daily",
+      "Limit daily fat intake to 20g"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring low-fat diet"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "lose weight",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Daily caloric intake should be 2500 calories",
+      "Macronutrient ratio should be 40% protein, 30% fat, 30% carbohydrates",
+      "Meal frequency should be 3 main meals and 2 snacks",
+      "Hydration should be at least 8 glasses of water per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring specific macronutrient ratios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Provide a balanced meal plan with 3 main meals and 2 snacks",
+      "Include a variety of protein sources such as lean meats, fish, and legumes",
+      "Specify the macronutrient breakdown (carbohydrates, protein, and fat) for each meal",
+      "Include a hydration plan with at least 8 glasses of water per day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring meal frequency and timing guidance"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "weight loss",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Plan includes 3 main meals and 2 snacks",
+      "Total daily calories is 2500",
+      "Includes 1.6-2.2 grams of protein per kilogram of body weight",
+      "Includes 5 servings of fruits and vegetables"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring snack suggestions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "70",
+      "goal": "Improve endurance for marathon training",
+      "restrictions": "Vegetarian"
+    },
+    "solution_criteria": [
+      "Plan should include 3-4 main meals and 2-3 snacks per day",
+      "Should include a balance of protein, complex carbohydrates, and healthy fats",
+      "Should be tailored to meet the athlete's caloric needs for optimal performance",
+      "Should include a variety of fruits and vegetables to support overall health"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with athletes requiring a meal plan for a specific event or competition"
+  }
+]

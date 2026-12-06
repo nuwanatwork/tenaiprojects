@@ -1,0 +1,401 @@
+[
+  {
+    "output": "Based on the provided information, I can suggest a general meal plan for this person. Please note that a personalized meal plan should be created in consultation with a registered dietitian or a healthcare professional.\n\nConsidering the individual's goal of weight loss, height, weight, dietary restrictions, and preferences, here's a general guideline:\n\n**Daily Caloric Intake:**\nTo promote weight loss, a daily caloric intake of 1500-1700 calories is a suitable range for a 175 cm (5'9\") tall individual. This caloric range will provide the necessary energy for daily activities while also promoting weight loss.\n\n**Macronutrient Breakdown:**\nAim for a balanced macronutrient distribution of:\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (110-154 grams)\n* Fat: 0.8-1 gram per kilogram of body weight (56 grams)\n* Carbohydrates: 2-3 grams per kilogram of body weight (140-210 grams)\n\n**Meal Ideas:**\n\n* **Breakfast:**\n\t+ Oatmeal with almond milk, banana, and walnuts (400 calories, 30g protein, 50g carbs, 15g fat)\n\t+ Scrambled tofu with spinach, mushrooms, and whole-grain toast (350 calories, 20g protein, 30g carbs, 10g fat)\n* **Lunch:**\n\t+ Quinoa salad with roasted vegetables (broccoli, bell peppers, carrots), chickpeas, and a citrus vinaigrette dressing (500 calories, 20g protein, 60g carbs, 10g fat)\n\t+ Lentil soup with whole-grain bread and a side salad (550 calories, 20g protein, 80g carbs, 10g fat)\n* **Dinner:**\n\t+ Grilled tofu or tempeh with roasted sweet potatoes, steamed green beans, and a side salad (450 calories, 20g protein, 60g carbs, 15g fat)\n\t+ Vegetable stir-fry with tofu, brown rice, and a small amount of oil (500 calories, 20g protein, 60g carbs, 15g fat)\n* **Snacks:**\n\t+ Fresh fruit salad with almonds (150 calories, 4g protein, 30g carbs, 8g fat)\n\t+ Carrot sticks with hummus (100 calories, 5g protein, 10g carbs, 10g fat)\n\n**Beverages:**\nAim to drink at least 8-10 glasses of water per day, and consider limiting sugary drinks and caffeine.\n\n**Key Principles:**\n\n* Eat a variety of whole, unprocessed foods\n* Incorporate protein-rich foods at every meal\n* Include healthy fats and complex carbohydrates\n* Limit sugary drinks and processed snacks\n* Drink plenty of water throughout the day\n\nPlease note that this is a general guideline and may need to be adjusted based on individual needs and preferences. It's essential to consult with a registered dietitian or a healthcare professional to create a personalized meal plan that suits this person's specific requirements.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian, gluten-free"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks per day",
+        "Meals are high in protein and fiber",
+        "Include a source of omega-3 fatty acids",
+        "Daily caloric intake is 2500 calories"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with dietary restrictions (e.g. vegetarian, gluten-free)"
+    },
+    "score": 6,
+    "reasoning": "The solution provides a general guideline for a vegetarian, gluten-free meal plan, but it lacks specific details and tailored recommendations for the individual's height and weight. The daily caloric intake is below the recommended range for weight loss, and the meal ideas could be more detailed and specific."
+  },
+  {
+    "output": "Based on the provided information, here's a personalized nutrition plan for the person aiming to lose weight while following a vegetarian diet:\n\n**Caloric Intake:**\nTo lose weight, the person should aim for a caloric deficit of 500-750 calories per day. Considering their height and weight, a suitable daily caloric intake for weight loss could be around 1500-1800 calories.\n\n**Macronutrient Breakdown:**\nA balanced vegetarian diet should include:\n\n* Protein: 0.8-1 gram per kilogram of body weight (around 56-70 grams per day)\n* Fat: 20-30% of total calories (around 35-45 grams per day)\n* Carbohydrates: 45-55% of total calories (around 150-200 grams per day)\n\n**Food Recommendations:**\n\n1. Protein sources:\n\t* Legumes (lentils, chickpeas, black beans, kidney beans)\n\t* Tofu, tempeh, and seitan\n\t* Nuts and seeds (almonds, chia seeds, hemp seeds)\n\t* Whole grains (quinoa, brown rice, whole wheat)\n2. Healthy fats:\n\t* Avocado\n\t* Nuts and seeds (listed above)\n\t* Olive oil\n3. Complex carbohydrates:\n\t* Whole grains (listed above)\n\t* Vegetables (leafy greens, broccoli, bell peppers)\n\t* Fruits (berries, citrus fruits, apples)\n4. Healthy snacks:\n\t* Fresh fruits and vegetables\n\t* Nuts and seeds (listed above)\n\t* Energy balls made with oats, nuts, and dried fruits\n\n**Meal Ideas:**\n\n1. Breakfast:\n\t* Overnight oats with almond milk, chia seeds, and fruit\n\t* Avocado toast on whole grain bread with scrambled tofu\n2. Lunch:\n\t* Whole grain pita stuffed with roasted vegetables, hummus, and mixed greens\n\t* Quinoa salad with roasted vegetables, chickpeas, and a citrus vinaigrette\n3. Dinner:\n\t* Lentil soup with whole grain bread and a side salad\n\t* Grilled tofu or tempeh with roasted vegetables and quinoa\n\n**Supplements:**\nTo support weight loss, consider adding the following supplements:\n\n1. Vitamin B12: essential for energy production and nerve function\n2. Omega-3 fatty acids: supports heart health and inflammation reduction\n3. Probiotics: promotes gut health and immune function\n\n**Remember:**\nLosing weight too quickly is not healthy. Aim for a gradual weight loss of 0.5-1 kg per week. Also, consult with a healthcare professional or registered dietitian to create a personalized meal plan tailored to individual needs and health goals.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Include 3 main meals and 2 snacks per day",
+        "Consume at least 1.6 grams of protein per kilogram of body weight",
+        "Limit daily carbohydrate intake to 200g",
+        "Drink at least 2 liters of water per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with specific nutritional goals (e.g. weight loss, muscle gain)"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a good foundation for a meal plan, but falls short in providing exact portion sizes and specific timing for meals and snacks. Additionally, it could benefit from a more detailed list of healthy snacks. Overall, it is a good starting point, but may require further refinement."
+  },
+  {
+    "output": "Based on the provided information, here's a tailored dietary plan for the person:\n\n**Caloric Intake:**\nTo support weight loss, the daily caloric intake should be around 1500-1800 calories. This will provide enough energy for daily activities while promoting a calorie deficit.\n\n**Macronutrient Breakdown:**\n\n* Carbohydrates: 45-50% of daily calories (150-200g)\n* Protein: 15-20% of daily calories (60-80g)\n* Fat: 25-30% of daily calories (30-40g)\n\n**Food Choices:**\nAs a vegetarian, the focus will be on plant-based protein sources, whole grains, and a variety of fruits and vegetables. Here are some recommendations:\n\n* Breakfast:\n\t+ Oatmeal with almond milk, banana, and walnuts\n\t+ Greek yogurt with berries and honey\n\t+ Whole-grain toast with avocado and scrambled eggs (use egg replacers if desired)\n* Lunch:\n\t+ Whole-grain wrap with hummus, cucumber, bell peppers, and sprouts\n\t+ Quinoa salad with roasted vegetables, chickpeas, and a citrus vinaigrette\n\t+ Lentil soup with whole-grain bread and a side salad\n* Dinner:\n\t+ Grilled tofu or tempeh with roasted vegetables and quinoa\n\t+ Vegetable stir-fry with brown rice and a small amount of healthy oil\n\t+ Lentil or vegetable curry with brown rice or whole-grain naan\n* Snacks:\n\t+ Fresh fruits and nuts\n\t+ Carrot sticks with hummus\n\t+ Dark chocolate (70% cocoa or higher)\n\n**Key Foods to Emphasize:**\n\n* Leafy greens (spinach, kale, collard greens)\n* Cruciferous vegetables (broccoli, cauliflower, Brussels sprouts)\n* Berries and other fruits (rich in fiber, vitamins, and antioxidants)\n* Legumes (lentils, chickpeas, black beans)\n* Whole grains (quinoa, brown rice, whole-grain bread)\n* Nuts and seeds (almonds, walnuts, chia seeds)\n\n**Key Foods to Limit or Avoid:**\n\n* Refined sugars\n* Processed meats\n* High-sodium foods\n* Fried foods\n* High-fat dairy products\n\n**Hydration:**\nDrink at least 8-10 glasses of water per day to stay hydrated and support weight loss.\n\n**Progress Tracking:**\nMonitor weight, measurements, and body fat percentage to track progress. Take progress photos and track food intake using a food diary or mobile app.\n\n**Consultation:**\nIt's always recommended to consult a registered dietitian or a healthcare professional for personalized dietary advice. They can help create a tailored plan based on individual needs and health goals.\n\nRemember, a balanced and varied diet is essential for weight loss and overall health. This plan provides a starting point, but it's essential to listen to your body and adjust as needed.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 5-6 main meals and 2-3 snacks per day",
+        "Includes a balanced mix of protein, complex carbohydrates, and healthy fats",
+        "Meals should be high in fiber and low in added sugars",
+        "Snacks should be nutrient-dense and easy to consume on-the-go"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athlete's personal preferences (e.g. food allergies, dislikes)"
+    },
+    "score": 8,
+    "reasoning": "The solution provides a good starting point for a single athlete with specific dietary needs, but it lacks some detail and specificity. The plan could be improved by providing exact portion sizes and more detailed macronutrient breakdowns."
+  },
+  {
+    "output": "Based on the given information, here's a general dietary plan and recommendations for a 175cm (5'9\") tall, 70kg (154lbs) vegetarian individual aiming to lose weight:\n\n**Daily Caloric Intake:**\nA safe and sustainable rate of weight loss is 0.5-1 kg (1.1-2.2 lbs) per week. To achieve this, the person can aim for a daily caloric intake of 1500-1700 calories.\n\n**Macronutrient Balance:**\nFor a vegetarian diet, a balanced macronutrient distribution is:\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (112-154 grams for this person)\n* Fat: 20-30% of total daily calories (35-50 grams)\n* Carbohydrates: 55-65% of total daily calories (175-225 grams)\n\n**Food Choices:**\nFocus on whole, unprocessed foods, including:\n\n1. Leafy greens (spinach, kale, collard greens)\n2. Cruciferous vegetables (broccoli, cauliflower, bell peppers)\n3. Legumes (lentils, chickpeas, black beans, kidney beans)\n4. Whole grains (brown rice, quinoa, whole wheat bread, whole grain pasta)\n5. Nuts and seeds (almonds, walnuts, chia seeds, flaxseeds)\n6. Fresh fruits (berries, citrus fruits, apples, bananas)\n7. Tofu and other plant-based protein sources (tempeh, seitan, veggie burgers)\n\n**Specific Food Recommendations:**\nFor breakfast:\n\n* Overnight oats with fruit and nuts (300-400 calories, 30-40g protein, 40-50g carbs)\n* Whole grain toast with avocado and scrambled eggs (350-450 calories, 20-25g protein, 30-40g carbs)\n\nFor lunch:\n\n* Lentil soup with whole grain bread and a side salad (400-500 calories, 20-25g protein, 60-70g carbs)\n* Grilled vegetable wrap with hummus and mixed greens (450-550 calories, 20-25g protein, 60-70g carbs)\n\nFor dinner:\n\n* Quinoa and black bean bowl with roasted vegetables (500-600 calories, 25-30g protein, 70-80g carbs)\n* Stuffed bell peppers with quinoa, beans, and vegetables (550-650 calories, 25-30g protein, 80-90g carbs)\n\n**Snacks:**\nInclude healthy snacks like:\n\n* Fresh fruits (100-150 calories, 5-10g carbs)\n* Raw or roasted nuts and seeds (100-150 calories, 10-15g carbs)\n* Veggie sticks with hummus (100-150 calories, 10-15g carbs)\n\n**Hydration:**\nAdequate hydration is essential for weight loss. Aim for at least 8-10 glasses of water per day.\n\n**Physical Activity:**\nCombine diet with regular physical activity, such as:\n\n* Brisk walking (30-60 minutes per day)\n* Strength training exercises (2-3 times per week)\n* Cardio exercises (jogging, cycling, swimming) (2-3 times per week)\n\nRemember, a healthy weight loss journey is not just about diet and exercise but also about maintaining a balanced lifestyle, including adequate sleep (7-9 hours per night) and stress management. Consult a healthcare professional or registered dietitian for personalized guidance.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Total daily caloric intake should be 2500 calories or less",
+        "The meal plan should include at least 3 main meals and 2 snacks",
+        "All meals should be balanced with a mix of protein, complex carbohydrates, and healthy fats",
+        "The meal plan should be tailored to the athlete's specific macronutrient needs"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with limited caloric intake"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a solid foundation for a meal plan, but falls short in terms of caloric intake and specific food recommendations. It also lacks detail on individual nutrient needs beyond macronutrient balance."
+  },
+  {
+    "output": "Based on the provided information, here's a personalized diet plan for the 175cm (5'9\") tall, 70kg (154 lbs) vegetarian who is aiming to lose weight:\n\n**Daily Caloric Intake:**\nTo support weight loss, a daily caloric intake of 1500-1800 calories is a good starting point. This will create a calorie deficit, which will help the person lose weight.\n\n**Macronutrient Breakdown:**\nAim for a balanced diet with the following macronutrient distribution:\n\n* Protein: 15-20% of daily calories (1.9-2.4 grams/kg body weight)\n* Fat: 20-25% of daily calories (20-25 grams)\n* Carbohydrates: 55-60% of daily calories (250-300 grams)\n\n**Meal Frequency and Timing:**\nEat 5-6 meals per day, spaced out every 2-3 hours, to keep the metabolism going and prevent excessive hunger.\n\n**Food Choices:**\nHere are some high-calorie, low-nutrient foods to avoid:\n\n* Sugary drinks\n* Refined grains\n* Processed snacks\n* High-sodium foods\n\nAnd here are some high-nutrient, low-calorie foods to focus on:\n\n* Leafy greens (spinach, kale, collard greens)\n* Broccoli, cauliflower, and other cruciferous vegetables\n* Legumes (lentils, chickpeas, black beans, kidney beans)\n* Whole grains (brown rice, quinoa, whole wheat bread)\n* Nuts and seeds (almonds, walnuts, chia seeds, flaxseeds)\n* Avocados and other healthy fats\n* Low-fat dairy or dairy alternatives (almond milk, soy milk)\n\n**Sample Meal Plan:**\n\nHere's a sample meal plan to get started:\n\n* Breakfast: Overnight oats with almond milk, rolled oats, and fresh berries (300 calories, 20g protein)\n* Snack: Carrot sticks with hummus (100 calories, 5g protein)\n* Lunch: Whole grain wrap with roasted vegetables, hummus, and avocado (400 calories, 15g protein)\n* Snack: Apple slices with almond butter (150 calories, 4g protein)\n* Dinner: Quinoa and black bean bowl with roasted vegetables and avocado (500 calories, 20g protein)\n* Snack: Greek yogurt with berries and walnuts (150 calories, 10g protein)\n\n**Remember:**\nThis is just a starting point, and the individual should adjust the meal plan based on their personal preferences and dietary needs. Also, it's essential to stay hydrated by drinking plenty of water throughout the day.\n\nPlease consult a healthcare professional or registered dietitian for a personalized diet plan that takes into account specific health needs and requirements.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks per day",
+        "Total daily protein intake is 170g",
+        "Breakfast should be high in complex carbohydrates",
+        "Lunch should be high in lean protein"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with high-protein requirement"
+    },
+    "score": 6,
+    "reasoning": "The solution provides a basic meal plan that meets some of the mandatory requirements, but lacks detail and specificity in other areas. The lack of explanation for the macronutrient breakdown and the limited sample meal plan options are notable weaknesses."
+  },
+  {
+    "output": "Based on the information provided, I can offer some general guidance on a healthy and balanced vegetarian diet for weight loss.\n\n**Caloric Intake:**\nTo support weight loss, it's recommended to aim for a daily caloric intake of 1500-1800 calories. This will provide an energy deficit of 500-750 calories, which can help with weight loss while still providing enough energy for daily activities.\n\n**Macronutrient Balance:**\nAim for a balanced diet that includes:\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (120-150 grams per day for a 70 kg person)\n* Fat: 20-30% of daily calories\n* Carbohydrates: 45-65% of daily calories\n\n**Vegetarian Food Options:**\nHere are some high-calorie, high-protein vegetarian food options that can help support weight loss:\n\n* Legumes: lentils, chickpeas, black beans, kidney beans\n* Nuts and seeds: almonds, walnuts, chia seeds, flaxseeds\n* Whole grains: brown rice, quinoa, whole wheat bread\n* Vegetables: broccoli, bell peppers, spinach, carrots\n* Fruits: apples, berries, citrus fruits\n* Protein-rich vegetarian foods: tofu, tempeh, seitan, veggie burgers\n\n**Meal Ideas:**\nHere are some sample meal ideas that can help support weight loss:\n\n* Breakfast: Overnight oats with nuts and fruit, whole grain toast with avocado and eggs\n* Lunch: Whole grain wrap with hummus, vegetables, and lean protein, quinoa salad with roasted vegetables and nuts\n* Dinner: Lentil soup with whole grain bread, stir-fry with tofu, vegetables, and brown rice\n* Snacks: Fresh fruit, carrot sticks with hummus, protein smoothie with nuts and seeds\n\n**Example Meal Plan:**\nHere's an example meal plan that meets the daily caloric needs and macronutrient balance for a 175 cm (5'9\") tall, 70 kg (154 lbs) person:\n\n* Breakfast: Oatmeal with almond milk, nuts, and fruit (400 calories, 20g protein)\n* Snack: Apple slices with almond butter (150 calories, 4g protein)\n* Lunch: Whole grain wrap with hummus, vegetables, and lean protein (500 calories, 20g protein)\n* Snack: Carrot sticks with hummus (100 calories, 5g protein)\n* Dinner: Quinoa salad with roasted vegetables and nuts (600 calories, 20g protein)\n* Snack: Greek yogurt with nuts and fruit (200 calories, 15g protein)\n\nRemember, this is just an example meal plan, and you should consult with a registered dietitian or a healthcare professional to create a personalized meal plan that meets your specific needs and goals.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Include 3-4 main meals and 2-3 snacks per day",
+        "Incorporate complex carbohydrates such as whole grains, fruits, and vegetables",
+        "Include lean protein sources such as legumes, tofu, and nuts",
+        "Limit processed foods and added sugars"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with complex carbohydrate needs"
+    },
+    "score": 8,
+    "reasoning": "The solution meets most of the mandatory requirements, but has some weaknesses in terms of personalization and food choices. Overall, the solution provides a good starting point for a vegetarian athlete, but may require further customization and refinement."
+  },
+  {
+    "output": "Based on the provided information, I can suggest a personalized meal plan for this individual. Please note that it's always best to consult with a registered dietitian or a healthcare professional for a tailored plan.\n\n**Daily Caloric Needs:**\nTo lose weight, a safe and sustainable rate of 1-2 pounds per week, the individual should aim for a daily caloric intake of 1500-1700 calories.\n\n**Macronutrient Breakdown:**\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (112-154 grams for this person)\n* Fat: 20-25% of daily calories (35-40 grams)\n* Carbohydrates: 45-55% of daily calories (130-170 grams)\n\n**Food Choices:**\nConsidering the dietary restrictions, here are some gluten-free and dairy-free food options:\n\n1. **Breakfast:**\n\t* Oatmeal with fresh fruits and nuts (gluten-free oats)\n\t* Smoothie bowl with almond milk, banana, spinach, and almond butter topping\n\t* Scrambled eggs with gluten-free toast and avocado\n2. **Lunch:**\n\t* Grilled chicken or fish with quinoa and roasted vegetables\n\t* Lentil or vegetable soup with gluten-free bread\n\t* Salad with mixed greens, grilled chicken, and a citrus vinaigrette dressing\n3. **Dinner:**\n\t* Grilled salmon or chicken breast with brown rice and steamed vegetables\n\t* Stir-fry with gluten-free soy sauce, mixed vegetables, and lean protein\n\t* Grilled tofu or tempeh with roasted sweet potatoes and green beans\n4. **Snacks:**\n\t* Fresh fruits and nuts\n\t* Gluten-free energy bars\n\t* Hummus with gluten-free crackers or vegetables\n\n**Beverages:**\n\n* Water: aim for at least 8 cups (64 ounces) per day\n* Herbal teas or decaf coffee: in moderation\n* Low-sugar juices: in moderation\n\n**Additional Tips:**\n\n* Eat regular meals to maintain stable energy levels\n* Incorporate physical activity, such as walking or light cardio, for at least 30 minutes per day\n* Monitor and adjust the caloric intake and macronutrient ratios as needed to achieve the desired weight loss\n\nRemember, losing weight is not just about cutting calories, but also about nourishing the body with whole, nutrient-dense foods. This meal plan serves as a starting point, and it's essential to consult with a healthcare professional to determine the best course of action for this individual's specific needs.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "gluten-free, dairy-free"
+      },
+      "solution_criteria": [
+        "Plan includes at least 3 balanced meals per day",
+        "Meals should be gluten-free and dairy-free",
+        "Total daily caloric intake should be 2000-2500",
+        "Include at least 1 source of protein and 1 source of complex carbohydrates in each meal"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes with specific dietary needs (e.g. celiac disease)"
+    },
+    "score": 6,
+    "reasoning": "The solution provides a good starting point for a meal plan, but it falls short in meeting the mandatory requirements for caloric intake and meal details. The plan could benefit from more specific and detailed information to ensure its effectiveness."
+  },
+  {
+    "output": "Based on the provided information, I'll create a personalized nutrition plan for muscle gain on a vegetarian diet. Here's a suggested meal plan and macronutrient breakdown:\n\n**Daily Caloric Needs:**\nTo gain muscle, you'll need to be in a calorie surplus, meaning you need to consume more calories than you burn. A safe and effective daily caloric intake for muscle gain on a vegetarian diet would be:\n\n* Maintenance calories (0% lean mass gain): 1800-2000 calories\n* Caloric surplus for muscle gain: 2200-2400 calories\n\n**Macronutrient Breakdown:**\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (120-154 grams per day)\n* Carbohydrates: 2-3 grams per kilogram of body weight (140-210 grams per day)\n* Fat: 0.5-1 gram per kilogram of body weight (35-70 grams per day)\n\n**Meal Plan:**\nHere's a sample meal plan to get you started:\n\n**Breakfast**\n\n* Overnight oats with almond milk, chia seeds, and fruit (400 calories, 20g protein, 60g carbs, 15g fat)\n* Whole-grain toast with avocado and scrambled tofu (400 calories, 20g protein, 60g carbs, 20g fat)\n\n**Snacks**\n\n* Apple slices with almond butter (150 calories, 4g protein, 15g carbs, 8g fat)\n* Greek yogurt with berries and honey (150 calories, 15g protein, 30g carbs, 0g fat)\n\n**Lunch**\n\n* Quinoa salad with roasted vegetables, chickpeas, and avocado (500 calories, 20g protein, 60g carbs, 20g fat)\n* Whole-grain wrap with hummus, cucumber, and bell peppers (500 calories, 15g protein, 60g carbs, 20g fat)\n\n**Snacks**\n\n* Carrot sticks with hummus (100 calories, 5g protein, 10g carbs, 10g fat)\n* Protein smoothie with banana, spinach, and almond milk (200 calories, 15g protein, 30g carbs, 10g fat)\n\n**Dinner**\n\n* Lentil soup with whole-grain bread and a side salad (550 calories, 25g protein, 80g carbs, 20g fat)\n* Stuffed bell peppers with quinoa, black beans, and avocado (550 calories, 20g protein, 60g carbs, 20g fat)\n\n**Supplements:**\nConsider adding the following supplements to support muscle gain:\n\n* Protein powder: Whey or pea protein, 25-30 grams per day\n* Creatine: 3-5 grams per day\n* Mass gainer: A vegetarian mass gainer supplement, 1-2 scoops per day\n\n**Tips:**\n\n* Eat every 3-4 hours to keep your muscles fueled and support growth.\n* Include a variety of protein sources, such as tofu, tempeh, lentils, chickpeas, and seitan.\n* Choose complex carbohydrates like whole grains, fruits, and vegetables.\n* Healthy fats like nuts, seeds, avocado, and olive oil support hormone production and overall health.\n* Stay hydrated by drinking plenty of water throughout the day.\n\nRemember, muscle gain requires patience, consistency, and a well-planned diet. Make sure to consult with a registered dietitian or a healthcare professional to tailor this plan to your individual needs.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "muscle gain",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 1.6-2.2 grams of protein per kilogram of body weight",
+        "Includes complex carbohydrates for sustained energy",
+        "Incorporates healthy fats for hormone regulation",
+        "Provides 1.5-2.0 grams of fiber per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring specific supplements"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a comprehensive meal plan and macronutrient breakdown, but falls short in calculating daily caloric needs based on the athlete's height and weight, and providing the fiber content and meal timing."
+  },
+  {
+    "output": "Based on the provided information, I'll suggest a calorie-controlled vegetarian meal plan to support weight loss for this individual. Here are some general guidelines:\n\n**Caloric Intake:**\nTo promote weight loss, it's essential to create a calorie deficit. A safe and sustainable rate of weight loss is 1-2 pounds per week. Assuming a daily maintenance calorie intake of 1,800-2,000 calories for a 175 cm (5'9\") tall person, we can reduce this number to 1,500-1,600 calories per day to promote weight loss.\n\n**Macronutrient Balance:**\nAim for a balanced diet with the following macronutrient distribution:\n\n* Protein: 15-20% of total daily calories (around 50-70 grams)\n* Fat: 20-25% of total daily calories (around 35-45 grams)\n* Carbohydrates: 55-60% of total daily calories (around 140-160 grams)\n\n**Vegetarian Meal Ideas:**\n\n1. Breakfast:\n\t* Oatmeal with almond milk, fruit, and nuts (300 calories, 5g protein, 40g carbs, 10g fat)\n\t* Whole-grain toast with avocado, cherry tomatoes, and hummus (400 calories, 10g protein, 30g carbs, 20g fat)\n2. Lunch:\n\t* Quinoa salad with roasted vegetables, chickpeas, and a citrus vinaigrette dressing (450 calories, 15g protein, 30g carbs, 20g fat)\n\t* Lentil soup with a side of mixed greens salad and a light vinaigrette (400 calories, 15g protein, 30g carbs, 10g fat)\n3. Snacks:\n\t* Baby carrots with hummus (100 calories, 5g protein, 10g carbs, 5g fat)\n\t* Fresh fruit with almonds (150 calories, 4g protein, 20g carbs, 8g fat)\n4. Dinner:\n\t* Grilled tofu with roasted sweet potatoes, broccoli, and brown rice (500 calories, 20g protein, 40g carbs, 20g fat)\n\t* Vegetable stir-fry with brown rice, tofu, and a small serving of almonds (450 calories, 15g protein, 30g carbs, 20g fat)\n\n**Hydration:**\nAim to drink at least 8-10 glasses of water per day to help with weight loss and overall health.\n\n**Remember:**\nThis is a general meal plan, and individual calorie needs may vary. It's essential to consult with a registered dietitian or a healthcare professional to create a personalized meal plan. Additionally, make sure to incorporate regular physical activity, such as walking or other exercises, to support weight loss.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Provide a balanced meal plan with at least 3 main meals and 2 snacks",
+        "Include a variety of protein sources such as legumes, nuts, and seeds",
+        "Ensure adequate hydration by including at least 8 cups of water per day",
+        "Limit processed foods and added sugars"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes with food aversions or dislikes"
+    },
+    "score": 7,
+    "reasoning": "The solution meets most of the mandatory requirements, but lacks specificity in terms of portion sizes and timing. Additionally, the detailed breakdown of calorie and macronutrient content is not provided. However, the solution does provide a clear and concise meal plan with specific calorie and macronutrient targets, and emphasizes the importance of hydration and regular physical activity."
+  },
+  {
+    "output": "Based on the provided information, here's a general guide for a vegetarian diet to support weight loss for a 175 cm (5'9\") tall individual weighing 70 kg (154 lbs):\n\n**Caloric Intake:**\n\nA safe and sustainable rate of weight loss is 0.5-1 kg per week. To achieve this, the person should aim for a daily caloric intake of 1500-1800 calories.\n\n**Macronutrient Breakdown:**\n\n* Carbohydrates: 45-55% of daily calories (focus on whole, unprocessed sources like whole grains, fruits, and vegetables)\n* Protein: 15-20% of daily calories (focus on plant-based sources like legumes, beans, lentils, tofu, and tempeh)\n* Fat: 25-30% of daily calories (focus on healthy fats like avocado, nuts, and seeds)\n\n**Meal Ideas:**\n\nHere are some sample meal ideas to support weight loss:\n\n* Breakfast: Overnight oats with fruits and nuts (300-400 calories), whole grain toast with avocado and eggs (350-450 calories)\n* Lunch: Lentil soup with whole grain bread and a side salad (400-500 calories), quinoa and vegetable stir-fry with tofu (450-550 calories)\n* Snack: Carrot sticks with hummus (100-150 calories), apple slices with almond butter (150-200 calories)\n* Dinner: Grilled tofu or tempeh with roasted vegetables and quinoa (500-600 calories), lentil curry with brown rice and naan (550-650 calories)\n\n**Key Vegetarian Foods:**\n\n* Legumes (lentils, chickpeas, black beans, kidney beans)\n* Whole grains (brown rice, quinoa, whole wheat bread, whole grain pasta)\n* Vegetables (dark leafy greens, bell peppers, carrots, sweet potatoes)\n* Fruits (apples, bananas, berries, citrus fruits)\n* Healthy fats (avocado, nuts, seeds, olive oil)\n\n**Beverages:**\n\n* Drink plenty of water throughout the day (at least 8-10 glasses)\n* Consider incorporating low-calorie drinks like green tea, black coffee, or unsweetened almond milk\n\n**Remember:**\n\n* Consult with a healthcare professional or registered dietitian to create a personalized meal plan.\n* Focus on whole, unprocessed foods as much as possible.\n* Incorporate physical activity, such as walking, jogging, or weight training, to support weight loss.\n\nPlease note that this is a general guide and may not meet the individual's specific needs. It's essential to consult with a healthcare professional or registered dietitian for a personalized plan.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks per day",
+        "Includes a balanced mix of protein, complex carbohydrates, and healthy fats",
+        "Meals should be prepared in advance to save time during competition",
+        "Should be easy to transport and consume on-the-go"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes with specific cultural or regional dietary preferences"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a solid foundation for a vegetarian meal plan, but falls short in providing specific details and practical guidance. The inclusion of key vegetarian foods and beverages is a notable strength, but the lack of specificity in meal timing and preparation, as well as physical activity, detract from the overall effectiveness of the plan."
+  },
+  {
+    "output": "Based on the provided information, I'll create a personalized dietary plan for this individual. As a vegetarian, they'll focus on whole, plant-based foods to achieve their weight loss goal.\n\n**Daily Caloric Intake:**\nTo lose 5kg, a safe and sustainable rate of weight loss, we'll aim for a daily caloric deficit of 500-750 calories. Based on the individual's height, weight, and activity level, I'll calculate their daily caloric needs as follows:\n\n* Basal Metabolic Rate (BMR): approximately 1,700 calories/day\n* Daily caloric needs: 1,700 - 500 (calorie deficit for weight loss) = 1,200 calories/day\n\n**Macronutrient Breakdown:**\nTo ensure a balanced diet, we'll aim for the following macronutrient distribution:\n\n* Protein: 1.6 grams/kg body weight = 56 grams/day\n* Fat: 20-30% of daily calories = 240-360 calories/day\n* Carbohydrates: 45-55% of daily calories = 540-720 calories/day\n\n**Food Choices:**\nHere are some examples of healthy, vegetarian foods to include in their diet:\n\n* Vegetables:\n\t+ Dark leafy greens (spinach, kale, collard greens)\n\t+ Cruciferous vegetables (broccoli, cauliflower, bell peppers)\n\t+ Colorful vegetables (carrots, tomatoes, bell peppers)\n\t+ Allium vegetables (garlic, onions, shallots)\n* Fruits:\n\t+ Berries (strawberries, blueberries, raspberries)\n\t+ Citrus fruits (oranges, grapefruits, lemons)\n\t+ Apples, bananas, and other non-starchy fruits\n* Legumes:\n\t+ Lentils, chickpeas, black beans, and kidney beans\n* Whole Grains:\n\t+ Brown rice, quinoa, whole wheat bread, and whole grain pasta\n* Healthy Fats:\n\t+ Nuts and seeds (almonds, walnuts, chia seeds, flaxseeds)\n\t+ Avocado and olive oil\n\n**Sample Meal Plan:**\nHere's a sample meal plan to get them started:\n\n* Breakfast: Overnight oats with fruit and nuts (300 calories)\n\t+ 1/2 cup rolled oats\n\t+ 1/2 cup unsweetened almond milk\n\t+ 1/2 cup mixed berries\n\t+ 1 tablespoon almond butter\n* Snack: Carrot sticks with hummus (100 calories)\n\t+ 4-5 carrot sticks\n\t+ 2 tablespoons hummus\n* Lunch: Quinoa salad with roasted vegetables (400 calories)\n\t+ 1/2 cup cooked quinoa\n\t+ 1 cup mixed roasted vegetables (broccoli, bell peppers, carrots)\n\t+ 2 tablespoons olive oil\n\t+ 1 tablespoon lemon juice\n* Snack: Apple slices with almond butter (150 calories)\n\t+ 1 medium apple\n\t+ 2 tablespoons almond butter\n* Dinner: Lentil soup with whole grain bread (500 calories)\n\t+ 1 cup cooked lentils\n\t+ 2 slices whole grain bread\n\t+ 1 tablespoon olive oil\n\n**Remember:**\nThis meal plan is just a starting point, and we can adjust the portion sizes and food choices based on individual preferences and progress. It's also essential to stay hydrated by drinking plenty of water throughout the day.\n\nPlease note that this is a general guide, and it's always recommended to consult with a registered dietitian or healthcare professional for a personalized nutrition plan.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "lose 5kg",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks per day",
+        "Total daily caloric intake is 2500 calories",
+        "At least 1.6 grams of protein per kilogram of body weight",
+        "Include 5 servings of fruits and vegetables per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes with certain health conditions (e.g. diabetes, kidney disease)"
+    },
+    "score": 7,
+    "reasoning": "The solution has some strengths, such as providing a clear meal plan and macronutrient breakdown. However, it has significant weaknesses, including the lack of a daily caloric total and a detailed explanation of the calorie deficit calculation. Overall, the solution meets some but not all of the mandatory requirements."
+  },
+  {
+    "output": "Based on the provided information, I'll suggest a calorie-controlled meal plan that's low in sodium and tailored to support weight loss for someone who is 175 cm (5'9\") and weighs 70 kg (154 lbs).\n\n**Daily Caloric Intake:**\nA safe and sustainable daily caloric intake for weight loss is 1500-1800 calories per day for a 175 cm tall person. Based on this, let's aim for 1600 calories per day.\n\n**Macronutrient Breakdown:**\nTo support weight loss, aim for a balanced diet with:\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (for a 70 kg person, that's 112-154 grams of protein per day)\n* Fat: 20-30% of total daily calories (about 32-48 grams of fat per day)\n* Carbohydrates: 45-65% of total daily calories (about 220-260 grams of carbohydrates per day)\n\n**Low-Sodium Food Choices:**\nTo meet the low-sodium requirement, focus on these foods:\n\n* Fresh fruits and vegetables\n* Lean protein sources (chicken, turkey, fish, tofu)\n* Whole grains (brown rice, quinoa, whole wheat bread)\n* Low-fat dairy products (milk, yogurt, cheese)\n* Healthy fats (avocado, nuts, seeds)\n\n**Sample Meal Plan:**\nHere's a sample meal plan to get you started:\n\n* Breakfast: Oatmeal with banana, almond milk, and walnuts (300 calories, 40g carbs, 15g protein, 10g fat)\n* Snack: Carrot sticks with hummus (100 calories, 10g carbs, 5g protein, 5g fat)\n* Lunch: Grilled chicken breast with roasted vegetables and quinoa (400 calories, 30g carbs, 40g protein, 10g fat)\n* Snack: Apple slices with peanut butter (150 calories, 20g carbs, 8g protein, 8g fat)\n* Dinner: Baked salmon with brown rice and steamed broccoli (400 calories, 40g carbs, 40g protein, 10g fat)\n\n**Remember:**\nStay hydrated by drinking plenty of water throughout the day. Also, consult with a healthcare professional or registered dietitian to create a personalized meal plan that suits your specific needs and preferences.\n\nPlease note that this is just a sample meal plan, and you should consult with a healthcare professional or registered dietitian to create a personalized meal plan that suits your specific needs and preferences.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "low-sodium diet"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks",
+        "Total daily sodium intake is less than 2300mg",
+        "Includes at least 5 servings of fruits and vegetables",
+        "Breakfast is within 30 minutes of waking up"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring low-sodium diet"
+    },
+    "score": 8,
+    "reasoning": "The solution meets most of the mandatory requirements, but lacks detail in certain areas. The meal plan is well-structured, but could benefit from more specific guidance on macronutrient breakdown and hydration timing. Overall, the solution is a good starting point, but may require further refinement for optimal effectiveness."
+  },
+  {
+    "output": "Based on the provided information, I'll create a sample meal plan for this person to help them achieve their weight loss goal.\n\n**Caloric Intake:**\nTo lose 5kg in 30 days, the person needs to create a calorie deficit of around 500-750 calories per day. Based on their height and weight, their daily calorie needs for weight loss are approximately 1500-1700 calories.\n\n**Macronutrient Breakdown:**\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (100-130 grams per day)\n* Fat: 0.5-1 gram per kilogram of body weight (35-50 grams per day)\n* Carbohydrates: 200-250 grams per day (complex carbohydrates such as whole grains, fruits, and vegetables)\n\n**Meal Plan:**\n\nHere's a sample 7-day meal plan, taking into account the person's dietary restrictions:\n\n**Monday**\n\n* Breakfast: Overnight oats with almond milk, rolled oats, and berries (300 calories, 20g protein, 40g carbs, 10g fat)\n* Lunch: Grilled chicken breast with quinoa and steamed vegetables (400 calories, 40g protein, 30g carbs, 10g fat)\n* Dinner: Baked salmon with sweet potato and green beans (400 calories, 40g protein, 30g carbs, 10g fat)\n\n**Tuesday**\n\n* Breakfast: Avocado toast with scrambled eggs and cherry tomatoes (300 calories, 20g protein, 20g carbs, 20g fat)\n* Lunch: Lentil soup with whole grain bread and a side salad (400 calories, 20g protein, 40g carbs, 10g fat)\n* Dinner: Grilled turkey breast with roasted broccoli and brown rice (400 calories, 40g protein, 30g carbs, 10g fat)\n\n**Wednesday**\n\n* Breakfast: Smoothie bowl with almond milk, banana, spinach, and almond butter (350 calories, 20g protein, 40g carbs, 15g fat)\n* Lunch: Grilled chicken breast with mixed greens and a citrus vinaigrette dressing (400 calories, 40g protein, 10g carbs, 10g fat)\n* Dinner: Baked chicken thighs with roasted carrots and quinoa (400 calories, 30g protein, 30g carbs, 15g fat)\n\n**Thursday**\n\n* Breakfast: Coconut milk yogurt with berries and chia seeds (300 calories, 15g protein, 30g carbs, 10g fat)\n* Lunch: Grilled chicken breast with brown rice and steamed asparagus (400 calories, 40g protein, 30g carbs, 10g fat)\n* Dinner: Grilled shrimp with zucchini noodles and cherry tomatoes (300 calories, 30g protein, 10g carbs, 10g fat)\n\n**Friday**\n\n* Breakfast: Omelette with spinach, mushrooms, and whole grain toast (250 calories, 20g protein, 10g carbs, 10g fat)\n* Lunch: Lentil salad with mixed greens and a citrus vinaigrette dressing (400 calories, 20g protein, 40g carbs, 10g fat)\n* Dinner: Grilled chicken breast with roasted Brussels sprouts and sweet potato (400 calories, 40g protein, 30g carbs, 10g fat)\n\n**Saturday**\n\n* Breakfast: Smoothie with almond milk, banana, spinach, and almond butter (350 calories, 20g protein, 40g carbs, 15g fat)\n* Lunch: Grilled chicken breast with mixed greens and a citrus vinaigrette dressing (400 calories, 40g protein, 10g carbs, 10g fat)\n* Dinner: Baked salmon with roasted green beans and quinoa (400 calories, 40g protein, 30g carbs, 10g fat)\n\n**Sunday**\n\n* Breakfast: Avocado toast with scrambled eggs and cherry tomatoes (300 calories, 20g protein, 20g carbs, 20g fat)\n* Lunch: Grilled chicken breast with brown rice and steamed asparagus (400 calories, 40g protein, 30g carbs, 10g fat)\n* Dinner: Grilled shrimp with zucchini noodles and cherry tomatoes (300 calories, 30g protein, 10g carbs, 10g fat)\n\n**Snacks:**\n\n* Fresh fruit and nuts (100-150 calories, 5-10g protein, 20-30g carbs, 5-10g fat)\n* Energy balls made with almond butter, oats, and coconut flakes (150-200 calories, 10-15g protein, 20-30g carbs, 10-15g fat)\n\n**Remember:**\n\n* Drink plenty of water throughout the",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "lose 5kg in 30 days",
+        "restrictions": "no added sugars, dairy-free"
+      },
+      "solution_criteria": [
+        "Include 3 main meals and 2 snacks per day",
+        "Consume at least 1.6g of protein per kilogram of body weight",
+        "Limit daily carbohydrate intake to 200g",
+        "Drink at least 2 liters of water per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring low-sugar diet"
+    },
+    "score": 8,
+    "reasoning": "The solution meets most of the mandatory requirements, but lacks detail in certain areas. The meal plan is well-structured and provides a good variety of options, but could benefit from more explicit calculations and explanations."
+  },
+  {
+    "output": "Based on the person's height, weight, and goal of weight loss, I'll provide a personalized dietary plan that meets their vegetarian requirements.\n\n**Caloric Intake:**\nTo support weight loss, the person should aim for a daily caloric intake of 1500-1800 calories.\n\n**Macronutrient Breakdown:**\n\n* Protein: 1.6-2.2 grams per kilogram of body weight (about 112-154 grams per day)\n* Fat: 20-30% of total calories (about 35-50 grams per day)\n* Carbohydrates: 55-65% of total calories (about 200-250 grams per day)\n\n**Vegetarian Food Options:**\nHere are some vegetarian food options that meet the person's dietary needs:\n\n* Protein sources:\n\t+ Legumes (lentils, chickpeas, black beans, kidney beans)\n\t+ Tofu and tempeh\n\t+ Nuts and seeds (almonds, chia seeds, hemp seeds)\n\t+ Whole grains (quinoa, brown rice, whole wheat)\n* Healthy fats:\n\t+ Avocado\n\t+ Nuts and seeds (listed above)\n\t+ Fatty fruits (olives, coconuts)\n* Complex carbohydrates:\n\t+ Whole grains (listed above)\n\t+ Vegetables (dark leafy greens, broccoli, bell peppers)\n\t+ Fruits (berries, citrus fruits)\n\n**Sample Meal Plan:**\n\nHere's a sample meal plan to get the person started:\n\n* Breakfast: Overnight oats with almond milk, chia seeds, and berries (300 calories, 20g protein, 40g carbs)\n* Snack: Carrot sticks with hummus (100 calories, 5g protein, 10g carbs)\n* Lunch: Whole grain pita stuffed with roasted vegetables (broccoli, bell peppers, and onions) and hummus (400 calories, 20g protein, 40g carbs)\n* Snack: Apple slices with almond butter (150 calories, 4g protein, 15g carbs)\n* Dinner: Quinoa and black bean bowl with roasted sweet potatoes and avocado (500 calories, 25g protein, 60g carbs)\n\n**Remember:**\nThis is just a starting point, and the person should consult with a registered dietitian or a healthcare professional to create a personalized meal plan that meets their specific needs. Also, it's essential to stay hydrated by drinking plenty of water throughout the day.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Include at least 3 high-fiber food groups",
+        "Provide a balanced macronutrient distribution",
+        "Include 2 protein sources",
+        "Limit daily caloric intake to 2500"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring high-fiber diet"
+    },
+    "score": 6,
+    "reasoning": "The solution has some strengths, such as providing a clear meal plan and a balanced macronutrient breakdown. However, it has significant weaknesses, including a non-compliant daily caloric intake, an unclear macronutrient distribution, and an insufficient protein source. Overall, the solution requires significant improvements to meet the task requirements."
+  },
+  {
+    "output": "Based on the provided information, I'll provide a general outline of a healthy low-fat diet plan for this person.\n\n**Caloric Intake:**\nTo lose 5kg in a sustainable way, a safe rate of weight loss is 0.5-1kg per week. Assuming a moderate-intensity lifestyle, the person's daily caloric intake should be around 1500-1700 calories. This will provide an energy deficit without being too restrictive.\n\n**Macronutrient Breakdown:**\nTo follow a low-fat diet, aim for the following macronutrient breakdown:\n\n* Protein: 30-40% of daily calories (45-60 grams)\n* Fat: 10-15% of daily calories (20-25 grams)\n* Carbohydrates: 50-60% of daily calories (200-250 grams)\n\n**Meal Plan:**\nHere's a sample meal plan for this person:\n\n* Breakfast:\n\t+ Monday: Oatmeal with fruits and nuts (250 calories, 40g carbs, 10g fat, 15g protein)\n\t+ Tuesday: Greek yogurt with berries and granola (200 calories, 30g carbs, 10g fat, 20g protein)\n\t+ Wednesday: Whole-grain toast with avocado and eggs (250 calories, 30g carbs, 15g fat, 15g protein)\n* Lunch:\n\t+ Monday: Grilled chicken breast with quinoa and vegetables (400 calories, 40g carbs, 15g fat, 35g protein)\n\t+ Tuesday: Lentil soup with whole-grain bread and a side salad (450 calories, 60g carbs, 10g fat, 20g protein)\n\t+ Wednesday: Grilled turkey breast with brown rice and mixed vegetables (400 calories, 40g carbs, 15g fat, 35g protein)\n* Snacks:\n\t+ Baby carrots with hummus (100 calories, 10g carbs, 10g fat, 5g protein)\n\t+ Fresh fruit salad with a tablespoon of almond butter (150 calories, 20g carbs, 8g fat, 4g protein)\n* Dinner:\n\t+ Monday: Grilled salmon with roasted vegetables and quinoa (400 calories, 30g carbs, 15g fat, 35g protein)\n\t+ Tuesday: Grilled chicken breast with roasted sweet potatoes and green beans (450 calories, 40g carbs, 15g fat, 35g protein)\n\t+ Wednesday: Lentil and vegetable curry with brown rice (450 calories, 60g carbs, 10g fat, 20g protein)\n\n**Beverages:**\nEncourage hydration with water, unsweetened tea, or black coffee. Limit sugary drinks and avoid added sugars.\n\n**Important Notes:**\n\n* Consult a healthcare professional or registered dietitian before starting any new diet plan.\n* This meal plan is a general outline and may need to be adjusted based on individual preferences, activity level, and overall health.\n* Incorporate physical activity, such as walking or jogging, to support weight loss and overall health.\n\nRemember, a balanced diet and regular exercise are essential for sustainable weight loss and overall well-being.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "lose 5kg",
+        "restrictions": "low-fat diet"
+      },
+      "solution_criteria": [
+        "Include 3 main meals and 2 snacks per day",
+        "Use lean protein sources (chicken, fish, tofu)",
+        "Incorporate 5 servings of fruits and vegetables daily",
+        "Limit daily fat intake to 20g"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring low-fat diet"
+    },
+    "score": 7,
+    "reasoning": "The solution meets some mandatory requirements but falls short in others. The lack of a daily caloric total and inclusion of 5 servings of fruits and vegetables daily are notable omissions. Additionally, the solution could benefit from more specific timing for meals and snacks."
+  },
+  {
+    "output": "Based on the person's height, weight, and dietary restrictions, I would recommend a balanced and nutritious vegetarian diet to support weight loss. Here's a general guide:\n\n1. Macronutrient balance:\n\t* Protein: 1.6-2.2 grams per kilogram of body weight (120-154 grams per day for a 70 kg person)\n\t* Fat: 20-35% of daily calories\n\t* Carbohydrates: 45-65% of daily calories\n2. Meal frequency and portion control:\n\t* Eat 3-5 main meals and 2-3 snacks in between, with portion sizes that leave you feeling satisfied but not overly full\n\t* Aim for 3-4 cups of vegetables, 2-3 cups of whole grains, and 1-2 cups of legumes per day\n3. Vegetarian protein sources:\n\t* Legumes (lentils, chickpeas, black beans, kidney beans)\n\t* Tofu and tempeh\n\t* Seitan (wheat gluten)\n\t* Nuts and seeds (almonds, chia seeds, hemp seeds)\n\t* Whole grains (quinoa, brown rice, whole wheat)\n4. Healthy fats:\n\t* Nuts and seeds (listed above)\n\t* Avocados\n\t* Olive oil\n\t* Fatty fruits (coconuts, olives)\n5. Hydration:\n\t* Drink at least 8-10 glasses of water per day\n\t* Limit sugary drinks and caffeine\n6. Sample meal ideas:\n\t* Breakfast: Overnight oats with fruit and nuts, or scrambled tofu with whole grain toast\n\t* Lunch: Lentil soup with whole grain crackers, or a salad with avocado, nuts, and seeds\n\t* Dinner: Grilled tofu with roasted vegetables and quinoa, or a stir-fry with tempeh, brown rice, and mixed vegetables\n\nSome specific vegetarian foods that are high in fiber, protein, and satiety-boosting nutrients include:\n\n* Legumes (black beans, chickpeas, lentils)\n* Leafy greens (spinach, kale, collard greens)\n* Cruciferous vegetables (broccoli, cauliflower, Brussels sprouts)\n* Nuts and seeds (almonds, chia seeds, hemp seeds)\n* Whole grains (quinoa, brown rice, whole wheat)\n* Tofu and tempeh\n\nRemember, a well-balanced vegetarian diet can be just as nutrient-dense as an omnivorous diet, as long as you're paying attention to protein, healthy fat, and fiber sources. Consult with a registered dietitian or a healthcare professional for personalized guidance.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "lose weight",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Daily caloric intake should be 2500 calories",
+        "Macronutrient ratio should be 40% protein, 30% fat, 30% carbohydrates",
+        "Meal frequency should be 3 main meals and 2 snacks",
+        "Hydration should be at least 8 glasses of water per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring specific macronutrient ratios"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a good starting point for a vegetarian meal plan, but falls short in providing specific daily caloric intake and macronutrient ratios. Additionally, some areas of meal frequency and portion control could be more detailed."
+  },
+  {
+    "output": "Based on the provided information, here's a general nutrition plan that may support the person's weight loss goal:\n\n1. Caloric intake: To promote weight loss, the person should aim for a daily caloric intake of 1500-1800 calories. This will help create a calorie deficit, which is necessary for weight loss.\n\n2. Macronutrient distribution: A balanced vegetarian diet should include:\n\t* Protein: 1.6-2.2 grams per kilogram of body weight (about 112-154 grams per day for a 70 kg person). Legumes, beans, lentils, tofu, tempeh, and seitan are good sources of protein.\n\t* Fat: 20-35% of daily calories (about 40-70 grams per day). Focus on unsaturated fats from nuts, seeds, avocados, and olive oil.\n\t* Carbohydrates: 45-65% of daily calories (about 225-300 grams per day). Emphasize whole, unprocessed sources like brown rice, quinoa, whole grains, fruits, and vegetables.\n\n3. Meal frequency and timing: Eating smaller, more frequent meals can help control hunger and boost metabolism. Aim for 3-5 main meals and 2-3 snacks per day.\n\n4. Hydration: Drink plenty of water throughout the day (at least 8-10 glasses).\n\n5. Recommended foods:\n\t* Breakfast: Overnight oats with fruits, nuts, and seeds; whole-grain toast with avocado and eggs (or tofu for a vegetarian alternative); smoothie bowls with frozen fruits, spinach, and almond milk.\n\t* Lunch: Whole-grain wraps with hummus, vegetables, and lean protein (like tofu or tempeh); lentil or vegetable soup with whole-grain bread; salads with mixed greens, beans, and nuts.\n\t* Snacks: Fresh fruits, carrot sticks with hummus, energy balls made from oats, nuts, and dried fruits; protein-rich snacks like Greek yogurt, energy bars (made from wholesome ingredients), or trail mix with nuts and seeds.\n\t* Dinner: Grilled tofu or tempeh with roasted vegetables and quinoa; vegetable stir-fry with brown rice, tofu, and a small amount of oil; lentil or vegetable curry with brown rice.\n\nSome vegetarian weight loss resources to explore:\n\n* The Vegetarian Resource Group (VRG)\n* The Academy of Nutrition and Dietetics (AND) - Vegetarian Diet\n* The American Heart Association (AHA) - Vegetarian Diet\n\nPlease consult a registered dietitian or healthcare professional for a personalized nutrition plan.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Provide a balanced meal plan with 3 main meals and 2 snacks",
+        "Include a variety of protein sources such as lean meats, fish, and legumes",
+        "Specify the macronutrient breakdown (carbohydrates, protein, and fat) for each meal",
+        "Include a hydration plan with at least 8 glasses of water per day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring meal frequency and timing guidance"
+    },
+    "score": 7,
+    "reasoning": "The solution provides a well-structured meal plan with a clear macronutrient breakdown, but falls short in providing exact portion sizes and a detailed daily caloric total. Additionally, the timing of each meal and snack is not specified, which may be a concern for some users."
+  },
+  {
+    "output": "Based on the person's height, weight, and goal of weight loss, and considering their dietary restriction of being vegetarian, I'll provide a general guideline for a healthy and balanced diet. Please note that everyone's nutritional needs are different, and it's always best to consult with a healthcare professional or registered dietitian for personalized recommendations.\n\n**Caloric Intake:**\n\nFor a vegetarian weight loss diet, a safe and sustainable caloric intake would be around 1500-1800 calories per day for a 175cm (5'9\") person. This will provide a caloric deficit, allowing for weight loss while still ensuring adequate energy for daily activities.\n\n**Macronutrient Breakdown:**\n\n1. Carbohydrates: 45-55% of daily calories\n\t* Focus on whole, plant-based foods like:\n\t\t+ Whole grains (brown rice, quinoa, whole wheat bread)\n\t\t+ Fruits (apples, berries, citrus fruits)\n\t\t+ Vegetables (dark leafy greens, bell peppers, carrots)\n2. Protein: 15-20% of daily calories\n\t* Include plant-based protein sources:\n\t\t+ Legumes (lentils, chickpeas, black beans)\n\t\t+ Tofu, tempeh, and seitan\n\t\t+ Nuts and seeds (almonds, chia seeds, hemp seeds)\n3. Fat: 25-35% of daily calories\n\t* Emphasize healthy fats:\n\t\t+ Avocados\n\t\t+ Nuts and seeds\n\t\t+ Whole grains\n\n**Sample Meal Plan:**\n\nHere's a sample meal plan to get you started:\n\n* Breakfast:\n\t+ Overnight oats with fruits and nuts (250 calories)\n\t+ Whole grain toast with avocado and scrambled eggs (300 calories)\n* Snacks:\n\t+ Fresh fruits and carrot sticks with hummus (150 calories)\n\t+ Trail mix with nuts and seeds (200 calories)\n* Lunch:\n\t+ Whole grain wrap with hummus, veggies, and lean beans (400 calories)\n\t+ Quinoa salad with roasted vegetables and a citrus vinaigrette (500 calories)\n* Dinner:\n\t+ Vegetable stir-fry with tofu and brown rice (450 calories)\n\t+ Lentil soup with whole grain bread and a side salad (500 calories)\n* Evening Snack:\n\t+ Greek yogurt with berries and honey (200 calories)\n\nRemember to stay hydrated by drinking plenty of water throughout the day.\n\n**Additional Tips:**\n\n1. Eat a variety of foods to ensure you're getting all the necessary nutrients.\n2. Incorporate physical activity, such as walking or jogging, to help with weight loss.\n3. Avoid processed and high-calorie foods, and try to limit your intake of added sugars and saturated fats.\n4. Monitor your progress and adjust your diet and exercise plan as needed.\n\nPlease consult with a healthcare professional or registered dietitian for a personalized plan tailored to your specific needs and goals.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175",
+        "weight": "70",
+        "goal": "weight loss",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Plan includes 3 main meals and 2 snacks",
+        "Total daily calories is 2500",
+        "Includes 1.6-2.2 grams of protein per kilogram of body weight",
+        "Includes 5 servings of fruits and vegetables"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring snack suggestions"
+    },
+    "score": 5,
+    "reasoning": "The solution provides a general guideline for a healthy and balanced diet, but fails to meet several mandatory requirements. The lack of specific food recommendations and exact daily caloric intake makes the plan less effective. Additionally, the solution does not take into account the athlete's weight in kilograms to calculate the protein intake, which is a critical component of a weight loss diet."
+  },
+  {
+    "output": "Based on the provided information, I'll provide a personalized nutrition plan for this individual to support their endurance goals for marathon training.\n\n**Caloric Needs:**\nTo improve endurance, this individual will require a caloric surplus to support muscle growth and repair. A safe estimate for endurance training is an additional 250-500 calories above maintenance levels. Based on the provided height and weight, a daily maintenance caloric intake of approximately 2,200-2,400 calories is estimated. Adding a surplus of 250-500 calories would put their daily caloric needs at 2,450-2,900 calories.\n\n**Macronutrient Breakdown:**\n\n1. Carbohydrates: 55-65% of total daily calories\n\t* Focus on complex carbohydrates such as whole grains, fruits, and vegetables, which provide sustained energy and support endurance performance.\n\t* Aim for 2-3 grams of carbohydrates per kilogram of body weight (e.g., 140-210 grams of carbs for this individual).\n2. Protein: 15-20% of total daily calories\n\t* As a vegetarian, it's essential to consume enough protein to support muscle growth and repair. Aim for 1.2-1.6 grams of protein per kilogram of body weight (e.g., 84-112 grams of protein for this individual).\n3. Fat: 20-25% of total daily calories\n\t* Focus on healthy fats such as nuts, seeds, avocado, and olive oil, which provide sustained energy and support overall health.\n\n**Meal Frequency and Timing:**\n\n1. Aim for 3-5 main meals and 2-3 snacks per day, spaced out every 2-3 hours.\n2. Include a mix of complex carbohydrates, protein, and healthy fats in each meal to provide sustained energy and support endurance performance.\n\n**Hydration:**\n\n1. Aim to drink at least 8-10 glasses of water per day, in addition to hydrating with sports drinks during long runs.\n\n**Sample Meal Plan:**\n\nHere's a sample meal plan to get this individual started:\n\n**Breakfast:**\n\n* Overnight oats with fruits, nuts, and seeds (400 calories, 60g carbs, 30g protein, 15g fat)\n* Whole grain toast with avocado and scrambled tofu (350 calories, 30g carbs, 25g protein, 20g fat)\n\n**Snack:**\n\n* Apple slices with almond butter (150 calories, 20g carbs, 4g protein, 8g fat)\n\n**Lunch:**\n\n* Whole grain pasta with marinara sauce, roasted vegetables, and tofu (500 calories, 60g carbs, 25g protein, 15g fat)\n\n**Snack:**\n\n* Greek yogurt with berries and honey (200 calories, 30g carbs, 20g protein, 0g fat)\n\n**Dinner:**\n\n* Quinoa and black bean bowl with roasted sweet potatoes and avocado (550 calories, 70g carbs, 25g protein, 20g fat)\n\n**Before Bed Snack:**\n\n* Whole grain crackers with hummus and banana slices (250 calories, 30g carbs, 10g protein, 10g fat)\n\n**Supplements:**\n\n1. Consider adding a plant-based protein powder supplement to support muscle growth and repair.\n2. Consult with a healthcare professional or registered dietitian to determine the best supplement options for this individual.\n\n**Progressive Overload:**\nAs this individual progresses with their marathon training, they should aim to increase their caloric intake to support increased energy demands. They should also aim to increase their carbohydrate and protein intake to support muscle growth and repair.\n\nRemember, this is just a sample meal plan, and it's essential to consult with a healthcare professional or registered dietitian to create a personalized nutrition plan that meets this individual's unique needs and goals.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "70",
+        "goal": "Improve endurance for marathon training",
+        "restrictions": "Vegetarian"
+      },
+      "solution_criteria": [
+        "Plan should include 3-4 main meals and 2-3 snacks per day",
+        "Should include a balance of protein, complex carbohydrates, and healthy fats",
+        "Should be tailored to meet the athlete's caloric needs for optimal performance",
+        "Should include a variety of fruits and vegetables to support overall health"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with athletes requiring a meal plan for a specific event or competition"
+    },
+    "score": 8,
+    "reasoning": "The solution provides a solid foundation for the athlete's nutrition plan, but could benefit from more detailed explanations and specific guidance on progressive overload. Overall, the plan is well-structured and provides a good starting point for the athlete."
+  }
+]

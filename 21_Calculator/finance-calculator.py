@@ -112,6 +112,10 @@ class FinanceCalculator:
             balance = principal
             payment_number = 0
             payment_date = first_payment_date
+            original_day = first_payment_date.day
+
+            if balance == 0:
+                return payment_date
     
             while balance > 0:
                 payment_number += 1
@@ -126,7 +130,7 @@ class FinanceCalculator:
                 month_index = payment_date.month  # Keep the original day when advancing months.
                 year = payment_date.year + (month_index // 12)
                 month = (month_index % 12) + 1
-                day = min(payment_date.day, calendar.monthrange(year, month)[1])
+                day = min(original_day, calendar.monthrange(year, month)[1])
                 payment_date = date(year, month, day)
         
     ## Function to calculate the number of payments required to pay off a loan

@@ -659,12 +659,12 @@ if __name__ == "__main__":
             "restrictions": "Dietary restrictions of the athlete"
         },
         output_file="dataset.json",
-        num_cases=20,
+        num_cases=10,
     )
 
     def run_prompt(prompt_inputs):
         prompt = f"""
-        What should this person eat?
+        Generate a one-day meal plan for an athlete based on the following inputs:
 
         - Height: {prompt_inputs['height']}
         - Weight: {prompt_inputs['weight']}

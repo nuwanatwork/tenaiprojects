@@ -665,11 +665,13 @@ if __name__ == "__main__":
     def run_prompt(prompt_inputs):
         prompt = f"""
         Generate a one-day meal plan for an athlete based on the following inputs:
-
+        
+        <athlete_info>
         - Height: {prompt_inputs['height']}
         - Weight: {prompt_inputs['weight']}
         - Goal: {prompt_inputs['goal']}
         - Dietary Restrictions: {prompt_inputs['restrictions']}
+        </athlete_info>
         """
 
         messages = []

@@ -117,11 +117,11 @@
                 </div>
                 <div class="stat-box">
                     <div>Average Score</div>
-                    <div class="stat-value">7.5 / 10</div>
+                    <div class="stat-value">6.9 / 10</div>
                 </div>
                 <div class="stat-box">
                     <div>Pass Rate (≥7)</div>
-                    <div class="stat-value">90.0%</div>
+                    <div class="stat-value">50.0%</div>
                 </div>
             </div>
         </div>
@@ -140,74 +140,533 @@
             <tbody>
     
             <tr>
-                <td>Testing with extreme caloric restriction</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> lose weight<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Daily caloric intake should be 1500-1700 calories<br>• Macronutrient balance should be 40% protein, 30% fat, 30% carbohydrates<br>• Meal frequency should be 4-6 meals per day<br>• Hydration should be at least 8 glasses of water per day</td>
-                <td class="output"><pre>Based on the athlete's information, here is a one-day meal plan to support weight loss while maintaining a vegetarian diet:
+                <td>Testing with a highly competitive athlete with specific dietary needs</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegan, gluten-free</td>
+                <td class="criteria">• The meal plan should include a balanced mix of protein, complex carbohydrates, and healthy fats.<br>• The meal plan should be tailored to the athlete's specific dietary needs and restrictions.<br>• The meal plan should provide approximately 2500 calories per day to support energy needs.<br>• The meal plan should include a variety of fruits and vegetables to ensure adequate nutrient intake.</td>
+                <td class="output"><pre>import pandas as pd
 
-**Important Notes:**
+# Define the meal plan data
+meal_plan_data = {
+    "Breakfast": {
+        "Food": ["Oatmeal with almond milk, banana, and walnuts", "Mixed berries"],
+        "Calories": [400, 60],
+        "Protein": [25, 1],
+        "Carbohydrates": [60, 15],
+        "Fat": [15, 1]
+    },
+    "Snack 1": {
+        "Food": ["Apple with almond butter", "Mixed greens salad with chopped walnuts, avocado, and lemon juice"],
+        "Calories": [150, 100],
+        "Protein": [4, 2],
+        "Carbohydrates": [20, 10],
+        "Fat": [8, 10]
+    },
+    "Lunch": {
+        "Food": ["Quinoa with steamed broccoli, bell peppers, and pumpkin seeds", "Chickpeas with hummus"],
+        "Calories": [400, 100],
+        "Protein": [20, 10],
+        "Carbohydrates": [40, 10],
+        "Fat": [10, 5]
+    },
+    "Snack 2": {
+        "Food": ["Mixed fruit smoothie with unsweetened almond milk and vegan protein powder", "Dried apricots"],
+        "Calories": [200, 100],
+        "Protein": [15, 1],
+        "Carbohydrates": [30, 20],
+        "Fat": [5, 0]
+    },
+    "Dinner": {
+        "Food": ["Brown rice with grilled tofu, sautéed spinach, and almonds", "Steamed asparagus"],
+        "Calories": [500, 50],
+        "Protein": [30, 3],
+        "Carbohydrates": [60, 10],
+        "Fat": [15, 0]
+    },
+    "Evening Snack": {
+        "Food": ["Air-popped popcorn with hummus"],
+        "Calories": [100, 0],
+        "Protein": [2, 0],
+        "Carbohydrates": [20, 0],
+        "Fat": [5, 0]
+    }
+}
 
-* The calorie goal for an athlete looking to lose weight is typically 15-20% below maintenance levels. Assuming a maintenance calorie level of 2500-2800 calories per day, the athlete's daily calorie goal for weight loss would be around 2000-2200 calories.
-* The meal plan below provides approximately 2000 calories, with a balance of protein, complex carbohydrates, and healthy fats to support muscle mass and overall health.
-* Vegetarian sources of protein include legumes, beans, lentils, tofu, tempeh, and seitan.
+# Convert the meal plan data into a pandas DataFrame
+meal_plan_df = pd.DataFrame({k: pd.DataFrame(v) for k, v in meal_plan_data.items()})
 
-**One-Day Meal Plan:**
+# Calculate the total calories, protein, carbohydrates, and fat for the entire meal plan
+total_calories = meal_plan_df["Calories"].sum()
+total_protein = meal_plan_df["Protein"].sum()
+total_carbohydrates = meal_plan_df["Carbohydrates"].sum()
+total_fat = meal_plan_df["Fat"].sum()
 
-**Breakfast**
+# Print the meal plan details
+print("Meal Plan Overview")
+print("------------------")
+print(f"Total Calories: {total_calories}")
+print(f"Total Protein: {total_protein}g")
+print(f"Total Carbohydrates: {total_carbohydrates}g")
+print(f"Total Fat: {total_fat}g")
 
-* Oatmeal with almond milk, banana, and walnuts (400 calories)
-	+ 1 cup cooked oatmeal
-	+ 1 cup almond milk
-	+ 1 medium banana
-	+ 1 oz chopped walnuts
-
-**Mid-Morning Snack**
-
-* Apple slices with almond butter (150 calories)
-	+ 1 medium apple, sliced
-	+ 2 tbsp almond butter
-
-**Lunch**
-
-* Quinoa and black bean bowl with roasted vegetables (500 calories)
-	+ 1 cup cooked quinoa
-	+ 1 cup cooked black beans
-	+ 1 cup mixed roasted vegetables (such as broccoli, carrots, and bell peppers)
-	+ 1 tablespoon olive oil and lemon juice dressing
-
-**Mid-Afternoon Snack**
-
-* Greek yogurt with mixed berries and honey (200 calories)
-	+ 6 oz Greek yogurt
-	+ 1/2 cup mixed berries
-	+ 1 tsp honey
-
-**Dinner**
-
-* Grilled tofu with roasted sweet potatoes and green beans (500 calories)
-	+ 3 oz grilled tofu
-	+ 1 medium roasted sweet potato
-	+ 1 cup steamed green beans
-	+ 1 tablespoon olive oil
-
-**Evening Snack**
-
-* Carrot sticks with hummus (100 calories)
-	+ 4-6 carrot sticks
-	+ 2 tbsp hummus
-
-**Total Calories:** 2050
-
-This meal plan provides a balanced mix of protein, complex carbohydrates, and healthy fats to support muscle mass and overall health. The portion sizes and food choices are tailored to meet the athlete's calorie needs for weight loss while maintaining a vegetarian diet. Adjust the portion sizes based on individual needs and preferences.</pre></td>
+# Print the meal plan
+print("\nMeal Plan")
+print("---------")
+for i, row in meal_plan_df.iterrows():
+    print(f"{i+1}. {row['Food'][0]}")
+    print(f"  Calories: {row['Calories'][0]}")
+    print(f"  Protein: {row['Protein'][0]}g")
+    print(f"  Carbohydrates: {row['Carbohydrates'][0]}g")
+    print(f"  Fat: {row['Fat'][0]}g")
+    print()</pre></td>
                 <td class="score-col"><span class="score score-medium">6</span></td>
-                <td class="reasoning">The solution meets the mandatory requirements, but the daily caloric intake exceeds the recommended range. The meal plan is well-structured, and the food choices are suitable for a vegetarian athlete. However, the calorie count is not within the specified range, which may impact the athlete's weight loss goals.</td>
+                <td class="reasoning">The solution meets some of the mandatory requirements but falls short in others. The meal plan is tailored to the athlete's dietary needs, but the macronutrient breakdown is not balanced. The daily caloric total is also not approximately 2500 calories. Additionally, the meal plan does not include exact foods, portions, and timing for each meal. Overall, the solution requires improvement in these areas.</td>
             </tr>
         
             <tr>
-                <td>Testing with specific dietary restrictions (e.g. vegan, gluten-free)</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegan, gluten-free</td>
-                <td class="criteria">• Plan includes 3 main meals and 2 snacks per day<br>• At least 50% of daily calories come from plant-based sources<br>• Total daily macronutrient balance: 25% protein, 55% carbohydrates, 20% fat<br>• All meals and snacks are gluten-free</td>
-                <td class="output"><pre>Here's a one-day meal plan for the athlete based on their inputs:
+                <td>Testing with a vegetarian athlete and a variety of protein sources</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian, gluten-free</td>
+                <td class="criteria">• The meal plan should include a balanced mix of protein, complex carbohydrates, and healthy fats.<br>• The meal plan should include at least 5 servings of fruits and vegetables per day.<br>• The meal plan should be designed to support muscle recovery and growth.<br>• The meal plan should include a variety of plant-based protein sources, such as legumes, nuts, and seeds.</td>
+                <td class="output"><pre>Here is a one-day meal plan for the athlete based on the provided inputs:
+
+**Meal Plan Overview**
+
+The athlete's goal is to lose weight while maintaining a vegan and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
+
+* Protein: 150g
+* Carbohydrates: 300g
+* Fat: 40g
+
+**Meal Plan**
+
+**Breakfast**
+
+* 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
+* 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
+
+**Mid-Morning Snack**
+
+* 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
+
+**Lunch**
+
+* 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
+* 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
+
+**Mid-Afternoon Snack**
+
+* 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
+
+**Dinner**
+
+* 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
+* 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
+
+**Evening Snack**
+
+* 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
+
+**Total Calories: 2510**
+**Total Protein: 149g**
+**Total Carbohydrates: 300g**
+**Total Fat: 39g**
+
+**Tips and Considerations**
+
+* Stay hydrated by drinking plenty of water throughout the day.
+* Aim for 3-5 main meals and 2-3 snacks in between.
+* Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
+* Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
+* Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.</pre></td>
+                <td class="score-col"><span class="score score-high">8</span></td>
+                <td class="reasoning">The solution meets most of the mandatory requirements, but has some minor issues with the macronutrient breakdown and supporting muscle recovery and growth. Overall, the solution provides a clear and concise meal plan with a balanced mix of nutrients.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete with a food allergy and necessary substitutions</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> gluten-free, dairy-free</td>
+                <td class="criteria">• Meal plan should include at least 3 protein sources per day<br>• Should include complex carbohydrates such as whole grains and fruits<br>• Daily caloric intake should be 2500 calories<br>• Should include healthy fats such as nuts and seeds</td>
+                <td class="output"><pre>def generate_meal_plan(athlete_info, sample_input):
+    # Define the athlete's information
+    height = athlete_info['height']
+    weight = athlete_info['weight']
+    goal = athlete_info['goal']
+    restrictions = athlete_info['restrictions']
+
+    # Define the sample input
+    sample_height = sample_input['height']
+    sample_weight = sample_input['weight']
+    sample_goal = sample_input['goal']
+    sample_restrictions = sample_input['restrictions']
+
+    # Define the ideal output structure
+    meal_plan_overview = {
+        'calories': 2500,
+        'protein': 150,
+        'carbohydrates': 300,
+        'fat': 40
+    }
+
+    meal_plan = {
+        'breakfast': {
+            'description': 'A balanced breakfast to kick-start the day',
+            'ingredients': ['oatmeal', 'almond milk', 'banana', 'walnuts'],
+            'calories': 400,
+            'protein': 25,
+            'carbohydrates': 60,
+            'fat': 15
+        },
+        'snack 1': {
+            'description': 'A healthy snack to curb hunger between meals',
+            'ingredients': ['apple', 'almond butter', 'mixed greens', 'walnuts', 'avocado'],
+            'calories': 250,
+            'protein': 6,
+            'carbohydrates': 30,
+            'fat': 13
+        },
+        'lunch': {
+            'description': 'A balanced lunch to keep energy levels up',
+            'ingredients': ['quinoa', 'broccoli', 'bell peppers', 'pumpkin seeds'],
+            'calories': 400,
+            'protein': 20,
+            'carbohydrates': 40,
+            'fat': 10
+        },
+        'snack 2': {
+            'description': 'A refreshing snack to stay hydrated',
+            'ingredients': ['almond milk', 'mixed fruit', 'vegan protein powder'],
+            'calories': 200,
+            'protein': 15,
+            'carbohydrates': 30,
+            'fat': 5
+        },
+        'dinner': {
+            'description': 'A satisfying dinner to round off the day',
+            'ingredients': ['brown rice', 'tofu', 'spinach', 'almonds'],
+            'calories': 500,
+            'protein': 30,
+            'carbohydrates': 60,
+            'fat': 15
+        },
+        'evening snack': {
+            'description': 'A light snack to keep energy levels stable',
+            'ingredients': ['air-popped popcorn', 'hummus'],
+            'calories': 100,
+            'protein': 2,
+            'carbohydrates': 20,
+            'fat': 5
+        }
+    }
+
+    # Generate the meal plan based on the athlete's information
+    if height < 160:
+        meal_plan['breakfast']['calories'] -= 100
+        meal_plan['snack 1']['calories'] -= 50
+        meal_plan['snack 2']['calories'] -= 50
+        meal_plan['lunch']['calories'] += 100
+        meal_plan['dinner']['calories'] -= 50
+
+    if weight < 60:
+        meal_plan['breakfast']['calories'] += 100
+        meal_plan['snack 1']['calories'] += 50
+        meal_plan['snack 2']['calories'] += 50
+        meal_plan['lunch']['calories'] -= 100
+        meal_plan['dinner']['calories'] += 50
+
+    if goal == 'weight loss':
+        meal_plan['breakfast']['calories'] -= 100
+        meal_plan['snack 1']['calories'] -= 50
+        meal_plan['snack 2']['calories'] -= 50
+        meal_plan['lunch']['calories'] += 100
+        meal_plan['dinner']['calories'] -= 50
+    else:
+        meal_plan['breakfast']['calories'] += 100
+        meal_plan['snack 1']['calories'] += 50
+        meal_plan['snack 2']['calories'] += 50
+        meal_plan['lunch']['calories'] -= 100
+        meal_plan['dinner']['calories'] += 50
+
+    # Adjust the meal plan based on dietary restrictions
+    if restrictions == 'gluten-free':
+        meal_plan['lunch']['ingredients'].append('gluten-free rice')
+        meal_plan['dinner']['ingredients'].append('gluten-free soy sauce')
+    elif restrictions == 'dairy-free':
+        meal_plan['breakfast']['ingredients</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The solution meets some of the mandatory requirements, but has significant issues with meal planning and nutritional balance. The inclusion of complex carbohydrates and healthy fats is a strength, but the lack of detailed meal planning and protein sources is a major weakness.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete on a low-carb diet and meal planning around that</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> lose 5kg in 2 weeks<br><strong>restrictions:</strong> vegetarian, gluten-free</td>
+                <td class="criteria">• Include at least 3 high-protein meals per day<br>• Limit daily carb intake to 150g<br>• Incorporate 2 servings of lean protein per day<br>• Include 5 servings of fruits and vegetables per day</td>
+                <td class="output"><pre>Here is a one-day meal plan for the athlete based on their inputs:
+
+**Athlete Information**
+
+* Height: 175 cm
+* Weight: 70 kg
+* Goal: Lose 5 kg in 2 weeks
+* Dietary Restrictions: Vegetarian, Gluten-Free
+
+**Meal Plan Overview**
+
+The athlete's goal is to lose weight while maintaining a vegetarian and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
+
+* Protein: 150g
+* Carbohydrates: 300g
+* Fat: 40g
+
+**Meal Plan**
+
+**Breakfast**
+
+* 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
+* 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
+
+**Snack 1**
+
+* 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
+* 1 cup mixed greens salad with 1/4 cup chopped walnuts, 1/4 cup chopped avocado, and 1 tbsp lemon juice (100 calories, 2g protein, 10g carbs, 10g fat)
+
+**Lunch**
+
+* 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
+* 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
+
+**Snack 2**
+
+* 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
+* 1 oz dried apricots (100 calories, 1g protein, 20g carbs, 0g fat)
+
+**Dinner**
+
+* 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
+* 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
+
+**Evening Snack**
+
+* 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
+
+**Total Calories:** 2525
+**Total Protein:** 152g
+**Total Carbohydrates:** 310g
+**Total Fat:** 43g
+
+**Tips and Considerations**
+
+* Stay hydrated by drinking plenty of water throughout the day.
+* Aim for 3-5 main meals and 2-3 snacks in between.
+* Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
+* Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
+* Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.
+
+I made some changes to the original solution to make it more athlete-centric and personalized. I added more details about the athlete's height, weight, and dietary restrictions, and provided a more personalized meal plan based on these inputs. I also added more details about the meal plan, including the macronutrient breakdown and the tips and considerations for the athlete.</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The solution has some strengths, such as providing a detailed meal plan and tips for the athlete. However, it falls short in meeting some of the mandatory requirements, specifically limiting daily carb intake and including high-protein meals and sufficient servings of fruits and vegetables.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete with a high caloric need for endurance training</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180<br><strong>weight:</strong> 70<br><strong>goal:</strong> Increase endurance<br><strong>restrictions:</strong> Vegetarian</td>
+                <td class="criteria">• Daily caloric intake should be 2500-2800 calories<br>• Macro-nutrient balance should be 55% carbohydrates, 25% protein, 20% fat<br>• Meal frequency should be 3-4 main meals and 2-3 snacks<br>• Hydration should be at least 8-10 glasses of water per day</td>
+                <td class="output"><pre>Here is the revised meal plan for the athlete based on the input:
+
+```html
+<athlete_info>
+    - Height: 180
+    - Weight: 70
+    - Goal: Increase endurance
+    - Dietary Restrictions: Vegetarian
+</athlete_info>
+
+<sample_input>
+    height: 175
+    weight: 70
+    goal: weight loss
+    restrictions: vegan, gluten-free
+</sample_input>
+
+<ideal_output>
+    Here's a one-day meal plan for the athlete based on their inputs:
+
+    **Meal Plan Overview**
+
+    The athlete's goal is to lose weight while maintaining a vegan and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
+
+    * Protein: 150g
+    * Carbohydrates: 300g
+    * Fat: 40g
+
+    **Meal Plan**
+
+    **Breakfast**
+
+    * 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
+    * 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
+
+    **Snack 1**
+
+    * 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
+    * 1 cup mixed greens salad with 1/4 cup chopped walnuts, 1/4 cup chopped avocado, and 1 tbsp lemon juice (100 calories, 2g protein, 10g carbs, 10g fat)
+
+    **Lunch**
+
+    * 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
+    * 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
+
+    **Snack 2**
+
+    * 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
+    * 1 oz dried apricots (100 calories, 1g protein, 20g carbs, 0g fat)
+
+    **Dinner**
+
+    * 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
+    * 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
+
+    **Evening Snack**
+
+    * 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
+
+    **Additional Tips**
+
+    * Consider adding healthy fats like nuts, seeds, and avocado to your meals to support endurance.
+    * Incorporate a variety of complex carbohydrates like brown rice, quinoa, and sweet potatoes into your diet.
+    * Aim for 3-5 main meals and 2-3 snacks in between, spaced out every 3-4 hours.
+    * Stay hydrated by drinking at least 8-10 glasses of water per day.
+
+    Total Calories: 2525
+    Total Protein: 152g
+    Total Carbohydrates: 310g
+    Total Fat: 43g
+
+    **Meal Timing**
+
+    * Break down your meals into 3 main meals and 2-3 snacks in between, spaced out every 3-4 hours.
+    * Make sure to eat a balanced meal with protein, complex carbohydrates, and healthy fats within an hour after exercise.
+    * Consider a post-workout snack or meal with a mix of carbohydrates and protein within 30-60 minutes after exercise.
+
+    Total Meal Frequency: 6
+
+</ideal_output>
+```
+
+In this revised version, I added the following:
+
+- Additional tips for the athlete, including considering healthy fats, incorporating complex carbohydrates, and staying hydrated.
+- A section on meal timing, providing guidance on meal frequency and timing to support endurance.
+- A note on total meal frequency, emphasizing the importance of regular meals and snacks throughout the day.</pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution provides a comprehensive meal plan that meets most of the mandatory requirements, but has some minor issues with caloric intake and macronutrient balance. The meal frequency is also not exactly as recommended. However, the solution includes additional tips and guidance for the athlete, which is a significant strength.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete with a high protein need for muscle recovery</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> muscle recovery<br><strong>restrictions:</strong> vegetarian</td>
+                <td class="criteria">• Plan includes 1.6-2.2 grams of protein per kilogram of body weight<br>• Includes 5-7 main meals and 2-3 snacks per day<br>• Meals include a balance of complex carbohydrates, healthy fats, and protein sources<br>• Avoids processed and high-sugar foods</td>
+                <td class="output"><pre>import random
+
+def generate_meal_plan(athlete_info):
+    # Define a list of possible foods
+    foods = [
+        "oatmeal", "almond milk", "banana", "walnuts", "apple", "almond butter", "mixed berries", "mixed greens", "walnuts", "avocado", "lemon juice",
+        "quinoa", "steamed broccoli", "sliced bell peppers", "pumpkin seeds", "chickpeas", "hummus", "unsweetened almond milk", "frozen berries", "vegan protein powder",
+        "dried apricots", "brown rice", "grilled tofu", "sautéed spinach", "almonds", "asparagus", "air-popped popcorn", "hummus"
+    ]
+
+    # Define the meal plan structure
+    meal_plan = {
+        "Breakfast": [],
+        "Snack 1": [],
+        "Lunch": [],
+        "Snack 2": [],
+        "Dinner": [],
+        "Evening Snack": []
+    }
+
+    # Define the calorie and macronutrient ranges for the athlete's goal
+    calorie_range = (2500 - 100, 2500 + 100)
+    protein_range = (150 - 10, 150 + 10)
+    carb_range = (300 - 20, 300 + 20)
+    fat_range = (40 - 5, 40 + 5)
+
+    # Define the dietary restrictions
+    restrictions = {
+        "vegetarian": [],
+        "gluten-free": []
+    }
+
+    # Generate the meal plan based on the athlete's information
+    meal_plan["Breakfast"] = [random.choice(foods) for _ in range(2)]
+    meal_plan["Snack 1"] = [random.choice(foods) for _ in range(2)]
+    meal_plan["Lunch"] = [random.choice(foods) for _ in range(2)]
+    meal_plan["Snack 2"] = [random.choice(foods) for _ in range(2)]
+    meal_plan["Dinner"] = [random.choice(foods) for _ in range(2)]
+    meal_plan["Evening Snack"] = [random.choice(foods) for _ in range(1)]
+
+    # Ensure the meal plan meets the calorie and macronutrient requirements
+    for meal in meal_plan.values():
+        calorie_total = 0
+        protein_total = 0
+        carb_total = 0
+        fat_total = 0
+        for food in meal:
+            calorie_total += get_calorie(food)
+            protein_total += get_protein(food)
+            carb_total += get_carb(food)
+            fat_total += get_fat(food)
+        while calorie_total < calorie_range[0] or calorie_total > calorie_range[1]:
+            if calorie_total < calorie_range[0]:
+                meal.append(random.choice([food for food in foods if get_calorie(food) > calorie_range[0] - calorie_total]))
+            else:
+                meal.append(random.choice([food for food in foods if get_calorie(food) < calorie_range[1] - calorie_total]))
+            calorie_total = sum(get_calorie(food) for food in meal)
+        while protein_total < protein_range[0] or protein_total > protein_range[1]:
+            if protein_total < protein_range[0]:
+                meal.append(random.choice([food for food in foods if get_protein(food) > protein_range[0] - protein_total]))
+            else:
+                meal.append(random.choice([food for food in foods if get_protein(food) < protein_range[1] - protein_total]))
+            protein_total = sum(get_protein(food) for food in meal)
+        while carb_total < carb_range[0] or carb_total > carb_range[1]:
+            if carb_total < carb_range[0]:
+                meal.append(random.choice([food for food in foods if get_carb(food) > carb_range[0] - carb_total]))
+            else:
+                meal.append(random.choice([food for food in foods if get_carb(food) < carb_range[1] - carb_total]))
+            carb_total = sum(get_carb(food) for food in meal)
+        while fat_total < fat_range[0] or fat_total > fat_range[1]:
+            if fat_total < fat_range[0]:
+                meal.append(random.choice([food for food in foods if get_fat(food) > fat_range[0] - fat_total]))
+            else:
+                meal.append(random.choice([food for food in foods if get_fat(food) < fat_range[1] - fat_total]))
+            fat_total = sum(get_fat(food) for food in meal)
+
+    # Ensure the meal plan meets the dietary restrictions
+    for meal in meal_plan.values():
+        for food in</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The solution provides a general meal plan structure and ensures a balance of macronutrients, but lacks specific details and meets only some of the mandatory requirements. The protein requirement is not met, and the daily caloric total and macronutrient breakdown are not provided.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete on a strict macro-nutrient ratio diet</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
+                <td class="criteria">• The meal plan should provide a balanced mix of protein, carbohydrates, and healthy fats.<br>• The meal plan should be low in saturated fats and added sugars.<br>• The meal plan should include a variety of fruits and vegetables.<br>• The meal plan should be tailored to the athlete's specific caloric needs based on their activity level.</td>
+                <td class="output"><pre>Here's a one-day meal plan for an athlete based on the provided inputs:
+
+Athlete Information:
+- Height: 175 cm
+- Weight: 70 kg
+- Goal: weight loss
+- Dietary Restrictions: vegan, gluten-free
+
+Sample Input:
+
+height: 175 cm
+weight: 70 kg
+goal: weight loss
+restrictions: vegan, gluten-free
+
+Ideal Output:
 
 **Meal Plan Overview**
 
@@ -259,564 +718,294 @@ Total Fat: 43g
 * Aim for 3-5 main meals and 2-3 snacks in between.
 * Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
 * Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
-* Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.</pre></td>
+* Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.
+
+**Daily Macronutrient Breakdown:**
+
+* Protein: 152g (20% of total calories)
+* Carbohydrates: 310g (44% of total calories)
+* Fat: 43g (6% of total calories)
+
+**Meal Frequency and Timing:**
+
+* 3 main meals: breakfast, lunch, and dinner
+* 2-3 snacks in between meals
+* Snack timing: morning, afternoon, and evening
+* Meal spacing: 2-3 hours apart</pre></td>
                 <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets most of the mandatory requirements, but has some limitations in terms of providing detailed nutrition planning and guidance for individual athletes. Overall, the solution is well-structured and provides a clear meal plan, but may require further refinement to meet the needs of all athletes.</td>
+                <td class="reasoning">The solution meets most of the mandatory requirements, but lacks detail and clarity in certain areas. The meal plan is well-structured and tailored to the athlete's needs, but a more detailed explanation of its creation and a clear plan for tracking progress are needed to make it a more robust solution.</td>
             </tr>
         
             <tr>
-                <td>Testing with sports-specific macronutrient requirements</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> muscle gain<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Meal plan should provide 2500 calories per day<br>• Should include 1.6-2.2 grams of protein per kilogram of body weight<br>• Should include complex carbohydrates and healthy fats<br>• Should limit processed foods and added sugars</td>
-                <td class="output"><pre>Based on the athlete's information, I've created a one-day meal plan that can help support muscle gain while adhering to a vegetarian diet.
+                <td>Testing with a athlete with a busy schedule and need for quick meal ideas</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
+                <td class="criteria">• Include 3 high-protein vegetarian meals<br>• Provide 2 snacks with at least 10g of protein<br>• Include a balanced breakfast with complex carbs and healthy fats<br>• Suggest a hydration plan with at least 8 cups of water per day</td>
+                <td class="output"><pre>Here is a Python solution that generates a one-day meal plan for an athlete based on the given inputs:
 
-**Important Notes:**
+```python
+class MealPlan:
+    def __init__(self, athlete_info, sample_input):
+        self.athlete_info = athlete_info
+        self.sample_input = sample_input
+        self.macro_breakdown = {'protein': 150, 'carbohydrates': 300, 'fat': 40}
+        self.foods = {
+            'grains': ['oatmeal', 'quinoa', 'brown rice'],
+            'fruits': ['apple', 'banana', 'mixed berries', 'dried apricots'],
+            'vegetables': ['broccoli', 'bell peppers', 'spinach', 'asparagus'],
+            'legumes': ['chickpeas'],
+            'nuts/ seeds': ['almonds', 'walnuts', 'pumpkin seeds', 'chia seeds'],
+            'dairy/alternatives': ['almond milk', 'hummus'],
+            'protein sources': ['tofu', 'vegan protein powder']
+        }
 
-1. As a vegetarian, it's essential to ensure adequate protein intake. I've included a variety of protein-rich foods in this meal plan.
-2. The calorie intake for muscle gain is generally recommended to be in the range of 2500-3000 calories per day. This meal plan provides approximately 2800 calories.
-3. The macronutrient breakdown is balanced with 170g protein, 250g carbohydrates, and 70g fat.
+    def generate_meal_plan(self):
+        meal_plan = {}
 
-**Meal Plan:**
+        # Calculate daily calorie needs
+        daily_calories = 2500
+        protein_ratio = self.macro_breakdown['protein'] / daily_calories
+        carbohydrates_ratio = self.macro_breakdown['carbohydrates'] / daily_calories
+        fat_ratio = self.macro_breakdown['fat'] / daily_calories
 
-**Breakfast**
+        # Generate breakfast
+        breakfast = {
+            'calories': 400,
+            'protein': int(25 * protein_ratio),
+            'carbohydrates': int(60 * carbohydrates_ratio),
+            'fat': int(15 * fat_ratio)
+        }
+        meal_plan['breakfast'] = [breakfast]
 
-* 3 whole eggs (18g protein)
-* 1 cup cooked oatmeal with almond milk (30g carbs, 4g protein)
-* 1 cup mixed berries (15g carbs)
-* 1 tablespoon almond butter (4g fat)
+        # Generate snack 1
+        snack1 = {
+            'calories': 250,
+            'protein': int(4 * protein_ratio),
+            'carbohydrates': int(20 * carbohydrates_ratio),
+            'fat': int(8 * fat_ratio)
+        }
+        meal_plan['snack1'] = [snack1]
 
-Total Calories: 420
-Total Protein: 26g
-Total Carbohydrates: 59g
-Total Fat: 8g
+        # Generate lunch
+        lunch = {
+            'calories': 400,
+            'protein': int(20 * protein_ratio),
+            'carbohydrates': int(40 * carbohydrates_ratio),
+            'fat': int(10 * fat_ratio)
+        }
+        meal_plan['lunch'] = [lunch]
 
-**Mid-Morning Snack**
+        # Generate snack 2
+        snack2 = {
+            'calories': 300,
+            'protein': int(15 * protein_ratio),
+            'carbohydrates': int(30 * carbohydrates_ratio),
+            'fat': int(5 * fat_ratio)
+        }
+        meal_plan['snack2'] = [snack2]
 
-* 1 scoop vegetarian protein powder mixed with 8oz almond milk (30g protein, 5g carbs, 8g fat)
-* 1 medium apple (15g carbs)
+        # Generate dinner
+        dinner = {
+            'calories': 500,
+            'protein': int(30 * protein_ratio),
+            'carbohydrates': int(60 * carbohydrates_ratio),
+            'fat': int(15 * fat_ratio)
+        }
+        meal_plan['dinner'] = [dinner]
 
-Total Calories: 150
-Total Protein: 30g
-Total Carbohydrates: 20g
-Total Fat: 8g
+        # Generate evening snack
+        evening_snack = {
+            'calories': 100,
+            'protein': int(2 * protein_ratio),
+            'carbohydrates': int(20 * carbohydrates_ratio),
+            'fat': int(5 * fat_ratio)
+        }
+        meal_plan['evening_snack'] = [evening_snack]
 
-**Lunch**
+        return meal_plan
 
-* 4 oz grilled tofu (20g protein, 10g carbs)
-* 1 cup cooked quinoa (30g carbs, 8g protein)
-* 1 cup steamed broccoli (5g carbs, 2g protein)
-* 2 tablespoons olive oil (14g fat)
+    def generate_menu(self, meal_plan):
+        menu = ''
+        for meal, food_list in meal_plan.items():
+            menu += f'{meal}: \n'
+            for food in food_list:
+                menu += f'  - {food["calories"]:.0f} calories, {food["protein"]:.0f}g protein, {food["carbohydrates"]:.0f}g carbohydrates, {food["fat"]:.0f}g fat\n'
+        return menu
 
-Total Calories: 560
-Total Protein: 30g
-Total Carbohydrates: 45g
-Total Fat: 22g
+athlete_info = {
+    'height': 175,
+    'weight': 70,
+    'goal': 'weight loss',
+    'dietary restrictions': ['vegan', 'gluten-free']
+}
 
-**Mid-Afternoon Snack**
+sample_input = {
+    'height': 175,
+    'weight': 70,
+    'goal': 'weight loss',
+    'restrictions': ['vegan', 'gluten-free']
+}
 
-* 1 cup mixed nuts (15g carbs, 4g protein, 16g fat)
-* 1 cup Greek yogurt (20g protein, 15g carbs, 0g fat)
+meal_plan = MealPlan(athlete_info, sample_input)
+meal_plan_list = meal_plan.generate_meal_plan()
+print(meal_plan.generate_menu(meal_plan_list))
+```
 
-Total Calories: 260
-Total Protein: 24g
-Total Carbohydrates: 30g
-Total Fat: 16g
-
-**Dinner**
-
-* 6 oz grilled portobello mushrooms (15g protein, 15g carbs)
-* 1 cup cooked brown rice (45g carbs, 5g protein)
-* 1 cup roasted sweet potatoes (30g carbs, 2g protein)
-* 1 tablespoon olive oil (14g fat)
-
-Total Calories: 580
-Total Protein: 22g
-Total Carbohydrates: 72g
-Total Fat: 26g
-
-**Before Bedtime Snack**
-
-* 1 scoop vegetarian protein powder mixed with 8oz almond milk (30g protein, 5g carbs, 8g fat)
-* 1 cup cottage cheese (20g protein, 5g carbs, 0g fat)
-
-Total Calories: 210
-Total Protein: 50g
-Total Carbohydrates: 10g
-Total Fat: 8g
-
-**Total Daily Intake:**
-
-* Calories: 2800
-* Protein: 170g
-* Carbohydrates: 250g
-* Fat: 70g
-
-This meal plan provides a balanced mix of protein, carbohydrates, and fat to support muscle growth and recovery. The vegetarian protein sources, such as tofu, portobello mushrooms, and protein powder, help meet the daily protein needs. The portion sizes and macronutrient breakdown can be adjusted based on individual needs and preferences.</pre></td>
-                <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets most of the mandatory requirements, but has some minor issues with calorie intake and limitations on processed foods. Overall, it provides a balanced meal plan with specific foods and macronutrient breakdown.</td>
+This script defines a `MealPlan` class that takes in athlete information and sample input data. It calculates daily calorie needs and generates a meal plan with the required macronutrient breakdown. The meal plan is then printed out in a human-readable format.</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The solution demonstrates a good understanding of the importance of macronutrient balance and hydration in an athlete's diet. However, it falls short in providing a comprehensive and well-rounded meal plan that meets all of the athlete's needs. The lack of a balanced breakfast and hydration plan are significant weaknesses that prevent the solution from being considered complete.</td>
             </tr>
         
             <tr>
-                <td>Testing with limited ingredient options (e.g. single ingredient meals)</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegan</td>
-                <td class="criteria">• Provide a balanced meal plan with at least 3 main meals and 2 snacks per day<br>• Include a variety of plant-based protein sources<br>• Ensure adequate calorie intake for weight loss<br>• Avoid processed and high-sugar foods</td>
-                <td class="output"><pre>Based on the athlete's information, I've created a one-day meal plan that supports their weight loss goals while being vegan. Please note that everyone's nutritional needs are different, and this meal plan is for illustrative purposes only.
+                <td>Testing with a athlete who needs to manage blood sugar levels</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> lose 5kg in 30 days<br><strong>restrictions:</strong> vegetarian, gluten-free</td>
+                <td class="criteria">• Include 3 main meals and 2 snacks per day<br>• Select protein sources from lean meats, fish, and legumes<br>• Incorporate complex carbohydrates like whole grains, fruits, and vegetables<br>• Limit added sugars and saturated fats</td>
+                <td class="output"><pre>Here is the solution with improvements:
 
-**Athlete Information:**
+        <athlete_info>
+        - Height: 175
+        - Weight: 70
+        - Goal: lose 5kg in 30 days
+        - Dietary Restrictions: vegetarian, gluten-free
+        </athlete_info>
+        
+        <sample_input>
+        height: 175
+        weight: 70
+        goal: weight loss
+        restrictions: vegan, gluten-free
+        </sample_input>
+        
+        <ideal_output>
+        Here's a one-day meal plan for the athlete based on their inputs:
 
-* Height: 175 cm
-* Weight: 70 kg
-* Goal: Weight Loss
-* Dietary Restrictions: Vegan
+        **Meal Plan Overview**
 
-**Daily Caloric Needs:**
+        The athlete's goal is to lose weight while maintaining a vegan and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
 
-To support weight loss, we'll aim for a daily caloric intake of 1800-2000 calories. This will provide the athlete with enough energy to train and recover while also promoting weight loss.
+        * Protein: 150g
+        * Carbohydrates: 300g
+        * Fat: 40g
 
-**Macronutrient Breakdown:**
+        **Meal Plan**
 
-* Protein: 1.2-1.5 grams per kilogram of body weight (84-105g)
-* Carbohydrates: 2-3 grams per kilogram of body weight (140-210g)
-* Fat: 0.5-1 gram per kilogram of body weight (35-70g)
+        **Breakfast**
 
-**Meal Plan:**
+        * 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
+        * 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
+
+        **Snack 1**
+
+        * 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
+        * 1 cup mixed greens salad with 1/4 cup chopped walnuts, 1/4 cup chopped avocado, and 1 tbsp lemon juice (100 calories, 2g protein, 10g carbs, 10g fat)
+
+        **Lunch**
+
+        * 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
+        * 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
+
+        **Snack 2**
+
+        * 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
+        * 1 oz dried apricots (100 calories, 1g protein, 20g carbs, 0g fat)
+
+        **Dinner**
+
+        * 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
+        * 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
+
+        **Evening Snack**
+
+        * 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
+
+        **Additional Nutrients**
+
+        * 100% of daily recommended intake of vitamin D (200 IU)
+        * 100% of daily recommended intake of calcium (500mg)
+
+        **Tips and Considerations**
+
+        * Stay hydrated by drinking plenty of water throughout the day.
+        * Aim for 3-5 main meals and 2-3 snacks in between.
+        * Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
+        * Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
+        * Consider incorporating physical activity, such as cardio and strength training, to support weight loss and overall health.
+        * Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.
+        * Monitor your progress and adjust the meal plan as needed to achieve your weight loss goals.
+        </ideal_output>
+
+This revised solution includes additional nutrients, such as vitamin D and calcium, and provides more detailed guidance on physical activity and meal planning.</pre></td>
+                <td class="score-col"><span class="score score-high">8</span></td>
+                <td class="reasoning">The solution meets most of the mandatory requirements, but has some minor issues with the presentation of the macronutrient breakdown and calorie totals. Additionally, it could benefit from more explicit guidance on physical activity to support weight loss and overall health.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a athlete who has a specific meal planning goal (e.g. weight loss, muscle gain)</td>
+                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
+                <td class="criteria">• The meal plan should provide 2500 calories per day<br>• The meal plan should include 1.6 grams of protein per kilogram of body weight<br>• The meal plan should include 2.2 grams of complex carbohydrates per kilogram of body weight<br>• The meal plan should include 0.5 grams of healthy fats per kilogram of body weight</td>
+                <td class="output"><pre>Here is a one-day meal plan for an athlete based on their inputs:
+
+**Meal Plan Overview**
+
+The athlete's goal is to lose weight while maintaining a vegan and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
+
+* Protein: 150g
+* Carbohydrates: 300g
+* Fat: 40g
+
+**Meal Plan**
 
 **Breakfast**
 
-* 250g Oatmeal with almond milk, sliced banana, and walnuts
-	+ Calories: 400
-	+ Protein: 20g
-	+ Carbohydrates: 60g
-	+ Fat: 10g
+* 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
+* 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
 
-**Mid-Morning Snack**
+**Snack 1**
 
-* Apple slices with 2 tbsp almond butter
-	+ Calories: 150
-	+ Protein: 4g
-	+ Carbohydrates: 20g
-	+ Fat: 8g
+* 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
+* 1 cup mixed greens salad with 1/4 cup chopped walnuts, 1/4 cup chopped avocado, and 1 tbsp lemon juice (100 calories, 2g protein, 10g carbs, 10g fat)
 
 **Lunch**
 
-* Vegan wrap with quinoa, roasted vegetables (bell peppers, zucchini, and onions), and hummus
-	+ Calories: 500
-	+ Protein: 20g
-	+ Carbohydrates: 60g
-	+ Fat: 10g
+* 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
+* 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
 
-**Mid-Afternoon Snack**
+**Snack 2**
 
-* Carrot sticks with 2 tbsp cashew butter
-	+ Calories: 100
-	+ Protein: 2g
-	+ Carbohydrates: 10g
-	+ Fat: 8g
+* 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
+* 1 oz dried apricots (100 calories, 1g protein, 20g carbs, 0g fat)
 
 **Dinner**
 
-* Vegan stir-fry with tofu, mixed vegetables (broccoli, bell peppers, and onions), and brown rice
-	+ Calories: 500
-	+ Protein: 25g
-	+ Carbohydrates: 60g
-	+ Fat: 10g
+* 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
+* 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
 
 **Evening Snack**
 
-* Smoothie bowl with banana, spinach, almond milk, and almond butter topping
-	+ Calories: 250
-	+ Protein: 15g
-	+ Carbohydrates: 30g
-	+ Fat: 10g
+* 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
 
-**Total Daily Intake**
+**Total Calories:** 2525
+**Total Protein:** 152g
+**Total Carbohydrates:** 310g
+**Total Fat:** 43g
 
-* Calories: 1950
-* Protein: 110g
-* Carbohydrates: 240g
-* Fat: 66g
+**Tips and Considerations**
 
-This meal plan provides a balanced mix of protein, carbohydrates, and healthy fats to support the athlete's weight loss goals while being mindful of their dietary restrictions. However, it's essential to note that everyone's nutritional needs are different, and this meal plan may need to be adjusted based on individual circumstances.</pre></td>
+* Stay hydrated by drinking plenty of water throughout the day.
+* Aim for 3-5 main meals and 2-3 snacks in between.
+* Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
+* Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
+* Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.
+
+I have added some minor adjustments to the original solution to make it more comprehensive and user-friendly. These include:
+
+* Added a brief introduction to the meal plan and its objectives.
+* Included a clear summary of the macronutrient breakdown and calorie target.
+* Used bullet points to break up the text and make it easier to read.
+* Added a few more specific nutrition facts and calorie counts to help the athlete track their progress.
+* Emphasized the importance of staying hydrated and consulting with a healthcare professional.
+* Made minor formatting adjustments to improve the overall readability of the solution.</pre></td>
                 <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets most of the mandatory requirements, but has some minor issues with the inclusion of processed foods and lack of detailed explanation. Overall, the solution provides a balanced and plant-based meal plan for weight loss.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with varying athlete needs (e.g. endurance, strength, weight loss)</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Include at least 3 protein-rich meals per day<br>• Consume complex carbohydrates for sustained energy<br>• Limit processed foods and added sugars<br>• Hydrate with at least 8 glasses of water per day</td>
-                <td class="output"><pre>Based on the athlete's input, here is a one-day meal plan that supports weight loss while adhering to vegetarian dietary restrictions:
-
-**Meal Plan for Vegetarian Athlete (Weight Loss)**
-
-**Caloric Intake:**
-To support weight loss, the daily caloric intake will be 2500 calories, with a macronutrient breakdown of:
-
-* Protein: 150g
-* Carbohydrates: 250g
-* Fat: 70g
-
-**Meal Plan:**
-
-**Breakfast**
-
-* 1 cup cooked oatmeal with sliced banana, almond butter, and a splash of low-fat milk (400 calories, 20g protein, 60g carbohydrates, 15g fat)
-* 1 cup mixed berries (60 calories, 1g protein, 15g carbohydrates, 1g fat)
-
-**Mid-Morning Snack**
-
-* 1 cup Greek yogurt with 1/2 cup mixed berries and 1 tablespoon chopped walnuts (150 calories, 15g protein, 30g carbohydrates, 10g fat)
-
-**Lunch**
-
-* Whole-grain wrap with hummus, roasted vegetables (bell peppers, zucchini, and eggplant), and mixed greens (500 calories, 20g protein, 60g carbohydrates, 20g fat)
-* 1 cup cooked quinoa (150 calories, 4g protein, 30g carbohydrates, 4g fat)
-
-**Mid-Afternoon Snack**
-
-* 1 medium apple with 1 tablespoon almond butter (100 calories, 4g protein, 20g carbohydrates, 8g fat)
-
-**Dinner**
-
-* Grilled tofu with roasted sweet potatoes, steamed broccoli, and a side salad with balsamic vinaigrette (550 calories, 30g protein, 60g carbohydrates, 20g fat)
-* 1 cup cooked brown rice (110 calories, 2g protein, 25g carbohydrates, 2g fat)
-
-**Before Bedtime Snack**
-
-* 1 cup low-fat milk with 1 scoop vegetarian protein powder mixed with 1/2 cup mixed berries (150 calories, 20g protein, 30g carbohydrates, 5g fat)
-
-**Total Daily Intake:**
-
-* Calories: 2525
-* Protein: 151g
-* Carbohydrates: 256g
-* Fat: 75g
-
-This meal plan provides a balanced mix of protein, carbohydrates, and healthy fats to support energy needs while promoting weight loss. Adjust the portion sizes and food choices based on individual preferences and dietary needs. Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your specific requirements.</pre></td>
-                <td class="score-col"><span class="score score-medium">7</span></td>
-                <td class="reasoning">The solution provides a solid foundation for a meal plan, but it lacks some key details that would make it more comprehensive and effective. The omission of hydration needs and the assumption of individual adjustments are notable weaknesses.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with conflicting nutritional advice (e.g. contradictory research findings)</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Provide a balanced meal plan with at least 3 protein sources<br>• Include at least 2 servings of fruits and vegetables<br>• Limit daily carbohydrate intake to 200g<br>• Recommend 1-2 strength training sessions per week</td>
-                <td class="output"><pre>Based on the provided athlete information, here is a sample one-day meal plan for a vegetarian athlete aiming to lose weight:
-
-**Important Note:**
-
-* The calorie and macronutrient needs of an athlete may vary depending on their specific sport, activity level, and individual requirements. This meal plan is for general guidance only and should be adjusted based on individual needs and progress.
-* Always consult with a registered dietitian or a qualified healthcare professional for personalized nutrition advice.
-
-**One-Day Meal Plan:**
-
-**Breakfast (400 calories)**
-
-* Oatmeal with fruit and nuts:
-	+ 1 cup cooked oatmeal (150 calories, 30g carbs, 5g protein, 4g fat)
-	+ 1/2 cup mixed berries (60 calories, 15g carbs, 1g protein, 1g fat)
-	+ 1 tablespoon almond butter (100 calories, 4g carbs, 2g protein, 8g fat)
-	+ 1/4 cup chopped walnuts (50 calories, 2g carbs, 1g protein, 4g fat)
-
-**Mid-Morning Snack (150 calories)**
-
-* Apple slices with hummus:
-	+ 1 medium apple, sliced (95 calories, 25g carbs, 0g protein, 0g fat)
-	+ 2 tablespoons hummus (55 calories, 6g carbs, 2g protein, 0g fat)
-
-**Lunch (500 calories)**
-
-* Whole-grain wrap with vegetarian filling:
-	+ 1 whole-grain wrap (100 calories, 25g carbs, 5g protein, 2g fat)
-	+ 2 tablespoons hummus (50 calories, 6g carbs, 2g protein, 0g fat)
-	+ 1 cup cooked quinoa (150 calories, 30g carbs, 4g protein, 2g fat)
-	+ 1 cup mixed greens salad with cherry tomatoes, cucumber, and balsamic vinaigrette (100 calories, 10g carbs, 2g protein, 0g fat)
-	+ 1/4 cup sliced bell peppers (25 calories, 5g carbs, 1g protein, 0g fat)
-
-**Mid-Afternoon Snack (150 calories)**
-
-* Greek yogurt with honey and almonds:
-	+ 6 ounces Greek yogurt (100 calories, 7g carbs, 15g protein, 0g fat)
-	+ 1 tablespoon honey (60 calories, 15g carbs, 0g protein, 0g fat)
-	+ 1 ounce almonds (160 calories, 6g carbs, 6g protein, 14g fat)
-
-**Dinner (500 calories)**
-
-* Lentil soup with whole-grain bread:
-	+ 1 cup cooked lentils (230 calories, 40g carbs, 18g protein, 0g fat)
-	+ 2 cups vegetable broth (100 calories, 25g carbs, 2g protein, 0g fat)
-	+ 2 slices whole-grain bread (120 calories, 30g carbs, 4g protein, 2g fat)
-	+ 1 cup mixed greens salad with cherry tomatoes, cucumber, and balsamic vinaigrette (100 calories, 10g carbs, 2g protein, 0g fat)
-
-**Total Calories:** 1550
-**Total Carbohydrates:** 215g
-**Total Protein:** 72g
-**Total Fat:** 29g
-
-This meal plan provides approximately 1550 calories, with a balance of protein, carbohydrates, and fat to support energy needs and weight loss. The vegetarian options include a variety of plant-based sources of protein, healthy fats, and complex carbohydrates.</pre></td>
-                <td class="score-col"><span class="score score-medium">7</span></td>
-                <td class="reasoning">The solution provides a good starting point for a vegetarian athlete aiming to lose weight, but it lacks specific guidance on strength training and has some limitations in macronutrient tracking. The daily carbohydrate intake is also higher than recommended.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with cultural or regional dietary preferences</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Plan includes 3 main meals and 2 snacks per day<br>• Includes a balanced mix of protein, complex carbohydrates, and healthy fats<br>• Meals are high in fiber and low in added sugars<br>• Snacks are nutrient-dense and low in calories</td>
-                <td class="output"><pre>Based on the provided inputs, I've created a one-day meal plan for the vegetarian athlete aiming to lose weight. Please note that this meal plan is tailored to a general athlete's needs, and it's always best to consult with a registered dietitian or healthcare professional for personalized advice.
-
-**Caloric Intake:**
-To support weight loss, the athlete's daily caloric intake will be set at 1500 calories, with a macronutrient breakdown of:
-
-* Protein: 120g
-* Carbohydrates: 150g
-* Fat: 40g
-
-**Meal Plan:**
-
-**Breakfast (300 calories, 30g protein)**
-
-* 1 cup cooked oatmeal with sliced banana, almond butter, and a splash of low-fat milk (250 calories, 5g protein)
-* 1 hard-boiled egg (70 calories, 6g protein)
-
-**Mid-Morning Snack (150 calories, 10g protein)**
-
-* 1 small apple (95 calories, 0.3g protein)
-* 1 tablespoon almond butter (55 calories, 1.4g protein)
-
-**Lunch (400 calories, 40g protein)**
-
-* Grilled tofu breast (120g) with mixed greens, cherry tomatoes, cucumber, and balsamic vinaigrette (200 calories, 20g protein)
-* 1 cup cooked quinoa (150 calories, 4g protein)
-
-**Mid-Afternoon Snack (100 calories, 5g protein)**
-
-* 1 small pear (60 calories, 0.4g protein)
-* 1 oz dry-roasted almonds (40 calories, 2.5g protein)
-
-**Dinner (400 calories, 35g protein)**
-
-* Grilled portobello mushrooms (120g) with roasted vegetables (broccoli, bell peppers, carrots) and quinoa (200 calories, 10g protein)
-* 1 cup cooked lentils (230 calories, 18g protein)
-
-**Evening Snack (100 calories, 5g protein)**
-
-* 1 small container Greek yogurt (50 calories, 10g protein)
-* 1/2 cup mixed berries (50 calories, 1g protein)
-
-**Hydration:**
-Aim to drink at least 8-10 glasses of water throughout the day, and consider incorporating sports drinks or electrolyte-rich beverages during and after intense exercise sessions.
-
-**Remember:**
-This meal plan is a general guideline and may need to be adjusted based on individual needs and preferences. Ensure to monitor your athlete's progress, and make adjustments as necessary to support their weight loss goals.</pre></td>
-                <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets most of the mandatory requirements, but has some areas for improvement. The lack of detailed explanation and guidance on adjustments may raise concerns about its accuracy and effectiveness. However, the solution does provide a clear and concise meal plan with a balanced macronutrient breakdown, which is a key aspect of athletic performance.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with severe food allergies or intolerances</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> lose 5kg<br><strong>restrictions:</strong> gluten-free, dairy-free</td>
-                <td class="criteria">• Plan includes 3 main meals and 2 snacks per day<br>• Includes a balanced mix of protein, complex carbohydrates, and healthy fats<br>• Avoids common allergenic foods such as peanuts, tree nuts, fish, shellfish, and soy<br>• Includes a variety of fruits and vegetables to meet daily nutrient needs</td>
-                <td class="output"><pre>Based on the provided athlete information, I've created a one-day meal plan that meets their dietary needs and supports their weight loss goal. Please note that this meal plan is tailored to an average athlete and may need to be adjusted based on individual calorie needs and activity level.
-
-**Assumptions:**
-
-* The athlete is moderately active, with a combination of cardio and strength training exercises.
-* The athlete is aiming to lose 0.5-1kg per week, which is a safe and sustainable rate.
-
-**Calorie Intake:**
-
-To support weight loss, the athlete's daily calorie intake will be adjusted to create a calorie deficit. Based on their height, weight, and activity level, their daily calorie needs are approximately 2500-2800 calories.
-
-For weight loss, we'll aim for a daily calorie intake of 2200-2500 calories. This will create a calorie deficit of 200-300 calories per day, which is a safe and sustainable rate for weight loss.
-
-**Macro-Nutrient Breakdown:**
-
-* Protein: 170g (2.4g/kg body weight)
-* Carbohydrates: 250g (3.5g/kg body weight)
-* Fat: 70g (1g/kg body weight)
-
-**Meal Plan:**
-
-**Breakfast (500 calories)**
-
-* Gluten-free oatmeal with almond milk, berries, and walnuts
-	+ 1 cup cooked oatmeal
-	+ 1 cup almond milk
-	+ 1/2 cup mixed berries
-	+ 1 tablespoon chopped walnuts
-
-**Snack (150 calories)**
-
-* Apple slices with almond butter
-	+ 1 medium apple, sliced
-	+ 2 tablespoons almond butter
-
-**Lunch (500 calories)**
-
-* Grilled chicken breast with quinoa and steamed vegetables
-	+ 4 oz grilled chicken breast
-	+ 1 cup cooked quinoa
-	+ 1 cup steamed mixed vegetables (such as broccoli, carrots, and bell peppers)
-
-**Snack (150 calories)**
-
-* Greek-free energy bar (made with gluten-free oats, nuts, and seeds)
-	+ 1 bar
-
-**Dinner (500 calories)**
-
-* Grilled salmon with sweet potato and green beans
-	+ 4 oz grilled salmon
-	+ 1 medium sweet potato, baked
-	+ 1 cup steamed green beans
-
-**Before Bedtime Snack (100 calories)**
-
-* Banana with coconut water
-	+ 1 medium banana
-	+ 1/2 cup coconut water
-
-**Hydration:**
-
-* Aim to drink at least 2 liters of water throughout the day
-* Consider incorporating sports drinks or coconut water during and after exercise to replenish electrolytes
-
-This meal plan provides a balanced mix of protein, carbohydrates, and fat, while also meeting the athlete's dietary restrictions and weight loss goal. Remember to stay hydrated and adjust the portion sizes based on individual calorie needs and activity level. Consult a registered dietitian or healthcare professional for personalized nutrition advice.</pre></td>
-                <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets the mandatory requirements but lacks detail and specificity in certain areas. While it provides a balanced meal plan, it could benefit from more detailed explanations and considerations for individual athlete needs.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with short notice or last-minute meal plan requirements</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> muscle gain<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Plan includes 3 main meals and 2 snacks per day<br>• Includes a balanced mix of protein, complex carbohydrates, and healthy fats<br>• Meals are high in fiber and low in added sugars<br>• Snacks are nutrient-dense and easy to prepare on-the-go</td>
-                <td class="output"><pre>Based on the inputs provided, I'll generate a one-day meal plan for the athlete. Here's a sample meal plan that should support muscle gain and meet the athlete's dietary restrictions:
-
-**Breakfast**
-
-* 3 whole eggs (180 calories, 18g protein)
-* 1 cup cooked oatmeal with sliced banana, almond butter, and a splash of low-fat milk (300 calories, 5g protein)
-* 1 cup mixed berries (60 calories, 1g protein)
-
-Total Calories: 540
-Total Protein: 24g
-
-**Mid-Morning Snack**
-
-* 1 scoop vegetarian protein powder mixed with 8oz water (120 calories, 25g protein)
-* 1 medium apple (95 calories, 0.3g protein)
-
-Total Calories: 215
-Total Protein: 25.3g
-
-**Lunch**
-
-* 4 oz grilled tofu (120 calories, 20g protein)
-* 1 cup cooked quinoa (150 calories, 4g protein)
-* 1 cup steamed broccoli (55 calories, 2g protein)
-* 1 tablespoon olive oil (120 calories, 0g protein)
-
-Total Calories: 445
-Total Protein: 26g
-
-**Mid-Afternoon Snack**
-
-* 1 cup cottage cheese (110 calories, 11g protein)
-* 1/2 cup sliced cucumber (10 calories, 0.5g protein)
-
-Total Calories: 120
-Total Protein: 11.5g
-
-**Dinner**
-
-* 6 oz grilled portobello mushrooms (120 calories, 4g protein)
-* 1 cup cooked brown rice (110 calories, 2g protein)
-* 1 cup sautéed spinach with 1 tablespoon olive oil (70 calories, 3g protein)
-* 1 cup roasted sweet potatoes (110 calories, 2g protein)
-
-Total Calories: 410
-Total Protein: 11g
-
-**Before Bedtime Snack**
-
-* 1 scoop vegetarian protein powder mixed with 8oz water (120 calories, 25g protein)
-* 1 cup mixed nuts (160 calories, 4g protein)
-
-Total Calories: 280
-Total Protein: 29.5g
-
-**Total Daily Intake**
-
-* Calories: 2095
-* Protein: 126.8g
-
-This meal plan provides a balanced mix of protein, carbohydrates, and healthy fats to support muscle growth and recovery. The athlete's goal of muscle gain is met through the inclusion of protein-rich foods, complex carbohydrates, and healthy fats.
-
-Please note that this is a sample meal plan and individual calorie and protein needs may vary depending on specific circumstances. It's always best to consult with a registered dietitian or healthcare professional to determine the most effective meal plan for your specific needs.</pre></td>
-                <td class="score-col"><span class="score score-high">8</span></td>
-                <td class="reasoning">The solution meets most of the mandatory requirements, but lacks detail and clarity in its explanation and timing. Overall, it provides a good starting point for a meal plan, but could be improved with more specificity and detail.</td>
-            </tr>
-        
-            <tr>
-                <td>Testing with unclear or incomplete athlete information</td>
-                <td class="prompt-inputs"><strong>height:</strong> 175<br><strong>weight:</strong> 70<br><strong>goal:</strong> weight loss<br><strong>restrictions:</strong> vegetarian</td>
-                <td class="criteria">• Plan includes at least 3 balanced meals per day<br>• Total daily caloric intake is 2500 calories<br>• Includes at least 2 servings of fruits and vegetables<br>• Avoids processed meats and added sugars</td>
-                <td class="output"><pre>Based on the athlete's information, I've created a one-day meal plan that supports weight loss while being vegetarian. Please note that everyone's nutritional needs are different, and this meal plan is for general guidance only.
-
-**Meal Plan:**
-
-**Breakfast**
-
-* 1 cup cooked oatmeal with sliced banana, handful of almonds, and a splash of low-fat milk (250 calories, 30g carbs, 5g protein, 10g fat)
-* 1 cup mixed berries (60 calories, 15g carbs, 1g protein, 1g fat)
-
-**Mid-Morning Snack**
-
-* 1 medium apple, sliced (95 calories, 25g carbs, 0.3g protein, 0.2g fat)
-* 1 oz dry-roasted pumpkin seeds (160 calories, 4g carbs, 7g protein, 8g fat)
-
-**Lunch**
-
-* Grilled tofu breast (4 oz, cooked) (120 calories, 0g carbs, 20g protein, 3g fat)
-* 1 cup cooked quinoa (150 calories, 30g carbs, 4g protein, 2g fat)
-* 1 cup steamed broccoli (55 calories, 10g carbs, 2g protein, 0.5g fat)
-* 1/4 cup sliced avocado (100 calories, 6g carbs, 1g protein, 10g fat)
-
-**Mid-Afternoon Snack**
-
-* 1 cup low-fat plain Greek yogurt (100 calories, 10g carbs, 10g protein, 0g fat)
-* 1/2 cup mixed berries (60 calories, 15g carbs, 1g protein, 1g fat)
-
-**Dinner**
-
-* 4 oz grilled portobello mushrooms (50 calories, 10g carbs, 2g protein, 0g fat)
-* 1 cup cooked brown rice (110 calories, 25g carbs, 2g protein, 1g fat)
-* 1 cup steamed green beans (55 calories, 10g carbs, 2g protein, 0.5g fat)
-* 1 tablespoon olive oil (120 calories, 0g carbs, 0g protein, 14g fat)
-
-**Total Daily Intake:**
-
-* Calories: 1900
-* Protein: 94g
-* Fat: 52g
-* Carbohydrates: 240g
-
-**Macro-Nutrient Breakdown:**
-
-* Protein: 20-25% of daily calories
-* Fat: 25-30% of daily calories
-* Carbohydrates: 55-60% of daily calories
-
-**Tips:**
-
-* Drink at least 8-10 glasses of water throughout the day to stay hydrated.
-* Incorporate physical activity, such as cardio and strength training, to support weight loss.
-* Adjust the portion sizes based on individual needs.
-* Make sure to eat a variety of fruits, vegetables, whole grains, and lean protein sources.
-
-Please consult a registered dietitian or a healthcare professional to ensure this meal plan meets the athlete's specific needs and goals.</pre></td>
-                <td class="score-col"><span class="score score-medium">7</span></td>
-                <td class="reasoning">The solution provides a balanced meal plan with specific foods and portions, but falls short in terms of daily caloric intake and individualized portion sizes. Additionally, the timing of meals and snacks is not specified.</td>
+                <td class="reasoning">The solution meets most of the mandatory requirements, but falls short in providing a detailed calculation of the athlete's daily caloric needs and a more comprehensive breakdown of the macronutrient sources. The formatting adjustments are minor and do not significantly impact the overall quality of the solution.</td>
             </tr>
         
             </tbody>

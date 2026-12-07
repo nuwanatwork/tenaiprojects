@@ -681,61 +681,49 @@ if __name__ == "__main__":
         </sample_input>
         
         <ideal_output>
-        Here's a one-day meal plan for the athlete based on their inputs:
-
-        **Meal Plan Overview**
-
-        The athlete's goal is to lose weight while maintaining a vegan and gluten-free diet. Given their height and weight, the meal plan is designed to provide approximately 2500 calories, with a macronutrient breakdown of:
-
-        * Protein: 150g
-        * Carbohydrates: 300g
-        * Fat: 40g
-
-        **Meal Plan**
-
-        **Breakfast**
-
-        * 1 cup cooked oatmeal with almond milk, banana, and walnuts (400 calories, 25g protein, 60g carbs, 15g fat)
-        * 1 cup mixed berries (60 calories, 1g protein, 15g carbs, 1g fat)
-
-        **Snack 1**
-
-        * 1 medium apple with 2 tbsp almond butter (150 calories, 4g protein, 20g carbs, 8g fat)
-        * 1 cup mixed greens salad with 1/4 cup chopped walnuts, 1/4 cup chopped avocado, and 1 tbsp lemon juice (100 calories, 2g protein, 10g carbs, 10g fat)
-
-        **Lunch**
-
-        * 1 cup cooked quinoa with 1 cup steamed broccoli, 1 cup sliced bell peppers, and 1/4 cup chopped pumpkin seeds (400 calories, 20g protein, 40g carbs, 10g fat)
-        * 1/2 cup chickpeas with 1 tbsp hummus (100 calories, 10g protein, 10g carbs, 5g fat)
-
-        **Snack 2**
-
-        * 1 cup mixed fruit smoothie with 1/2 cup unsweetened almond milk, 1/4 cup frozen berries, and 1 scoop vegan protein powder (200 calories, 15g protein, 30g carbs, 5g fat)
-        * 1 oz dried apricots (100 calories, 1g protein, 20g carbs, 0g fat)
-
-        **Dinner**
-
-        * 1 cup cooked brown rice with 1 cup grilled tofu, 1 cup sautéed spinach, and 1/4 cup chopped almonds (500 calories, 30g protein, 60g carbs, 15g fat)
-        * 1 cup steamed asparagus (50 calories, 3g protein, 10g carbs, 0g fat)
-
-        **Evening Snack**
-
-        * 1 cup air-popped popcorn with 1 tbsp hummus (100 calories, 2g protein, 20g carbs, 5g fat)
-
-        Total Calories: 2525
-        Total Protein: 152g
-        Total Carbohydrates: 310g
-        Total Fat: 43g
-
-        **Tips and Considerations**
-
-        * Stay hydrated by drinking plenty of water throughout the day.
-        * Aim for 3-5 main meals and 2-3 snacks in between.
-        * Include a variety of fruits, vegetables, whole grains, and lean protein sources in your diet.
-        * Be mindful of portion sizes and adjust as needed to meet your calorie and macronutrient goals.
-        * Consult with a registered dietitian or a healthcare professional to ensure this meal plan meets your individual needs and goals.
+        - Daily caloric total: 2000 kcal
+        - Macronutrient breakdown: 50% carbs, 30% protein, 20% fats
+        - Meals:
+            - Breakfast (8:00 AM): Oatmeal with almond milk, chia seeds, and berries (350 kcal)
+            - Snack (10:30 AM): Apple with peanut butter (200 kcal)
+            - Lunch (1:00 PM): Quinoa salad with chickpeas, cucumber, and olive oil dressing (500 kcal)
+            - Snack (4:00 PM): Protein smoothie with banana, spinach, and vegan protein powder (300 kcal)
+            - Dinner (7:00 PM): Lentil soup with whole grain bread (650 kcal)
         </ideal_output>
-        The solution meets most of the mandatory requirements, but has some limitations in terms of providing detailed nutrition planning and guidance for individual athletes. Overall, the solution is well-structured and provides a clear meal plan.
+        
+        <sample_input>
+        height: 180
+        weight: 80
+        goal: muscle gain
+        restrictions: none
+        </sample_input>
+        
+        <ideal_output>
+        - Daily caloric total: 3000 kcal
+        - Macronutrient breakdown: 40% carbs, 40% protein, 20% fats
+        - Meals:
+            - Breakfast (7:30 AM): Scrambled eggs with spinach and whole grain toast (600 kcal)
+            - Snack (10:00 AM): Greek yogurt with honey and almonds (250 kcal)
+            - Lunch (12:30 PM): Grilled chicken breast with brown rice and broccoli (700 kcal)
+            - Snack (3:30 PM): Protein bar and a banana (300 kcal)
+            - Dinner (6:30 PM): Salmon with quinoa and roasted vegetables (800 kcal)
+        </ideal_output>
+        <sample_input>
+        height: 165
+        weight: 60
+        goal: maintain weight
+        restrictions: vegetarian
+        </sample_input>
+        <ideal_output>
+        - Daily caloric total: 2200 kcal
+        - Macronutrient breakdown: 55% carbs, 25% protein, 20% fats
+        - Meals:
+            - Breakfast (8:00 AM): Greek yogurt parfait with granola and berries (400 kcal)
+            - Snack (10:30 AM): Hummus with carrot and cucumber sticks (200 kcal)
+            - Lunch (1:00 PM): Lentil and vegetable stew with whole grain bread (600 kcal)
+            - Snack (4:00 PM): Mixed nuts and an apple (300 kcal)
+            - Dinner (7:00 PM): Tofu stir-fry with brown rice and vegetables (700 kcal)
+        </ideal_output>
         """
 
         messages = []

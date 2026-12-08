@@ -674,56 +674,184 @@ if __name__ == "__main__":
         </athlete_info>
         
         <sample_input>
-        height: 175
-        weight: 70
-        goal: weight loss
-        restrictions: vegan, gluten-free
+            age: 30
+            sex: male
+            height: 175 cm
+            weight: 70 kg
+            goal: weight loss while maintaining muscle mass and athletic performance
+            activity_level: high
+            training_frequency: 5 days per week
+            training_type: strength training and cardiovascular exercise
+            dietary_preferences: no specific preferences
+            restrictions: none
+            allergies: none
+            meals_per_day: 5-6
         </sample_input>
         
         <ideal_output>
-        - Daily caloric total: 2000 kcal
-        - Macronutrient breakdown: 50% carbs, 30% protein, 20% fats
-        - Meals:
-            - Breakfast (8:00 AM): Oatmeal with almond milk, chia seeds, and berries (350 kcal)
-            - Snack (10:30 AM): Apple with peanut butter (200 kcal)
-            - Lunch (1:00 PM): Quinoa salad with chickpeas, cucumber, and olive oil dressing (500 kcal)
-            - Snack (4:00 PM): Protein smoothie with banana, spinach, and vegan protein powder (300 kcal)
-            - Dinner (7:00 PM): Lentil soup with whole grain bread (650 kcal)
+        # One-Day Athlete Meal Plan
+
+        ## 1. Athlete Profile and Nutrition Strategy
+
+        **Objective:** Reduce body fat while preserving lean muscle mass, supporting athletic performance and promoting recovery.
+
+        **Athlete profile:**
+        - Age: 30 years
+        - Height: 175 cm
+        - Weight: 70 kg
+        - Activity: High
+        - Training: Strength training and cardiovascular exercise, 5 days per week
+        - Dietary restrictions: None
+
+        **Daily nutrition targets (illustrative):**
+
+        | Nutrient | Daily target |
+        |---|---:|
+        | Energy | 2,314 kcal |
+        | Protein | 170 g |
+        | Carbohydrates | 260 g |
+        | Fat | 66 g |
+
+        The calorie target assumes that an individualized energy assessment has already established an appropriate, moderate calorie deficit.
+
+        Protein intake is prioritized to support muscle maintenance during weight loss. Carbohydrates provide energy for training and recovery, while dietary fats support normal physiological functions.
+
+        ## 2. Daily Meal Plan
+
+        ### Breakfast – Overnight Oats and Greek Yogurt
+
+        - Rolled oats: 60 g
+        - Plain low-fat Greek yogurt: 200 g
+        - Banana: 100 g
+        - Chia seeds: 10 g
+
+        **Estimated nutrition:**
+        - Calories: 544 kcal
+        - Protein: 35 g
+        - Carbohydrates: 65 g
+        - Fat: 16 g
+
+        ### Morning Snack – Apple and Cottage Cheese
+
+        - Low-fat cottage cheese: 150 g
+        - Medium apple: 150 g
+
+        **Estimated nutrition:**
+        - Calories: 243 kcal
+        - Protein: 20 g
+        - Carbohydrates: 25 g
+        - Fat: 7 g
+
+        ### Lunch – Grilled Chicken and Quinoa Bowl
+
+        - Skinless grilled chicken breast: 130 g cooked
+        - Quinoa: 180 g cooked
+        - Broccoli: 100 g
+        - Bell peppers: 100 g
+        - Extra virgin olive oil: measured portion
+
+        **Estimated nutrition:**
+        - Calories: 642 kcal
+        - Protein: 45 g
+        - Carbohydrates: 75 g
+        - Fat: 18 g
+
+        ### Afternoon Snack – Protein Smoothie
+
+        - Whey protein: 25 g
+        - Banana: 100 g
+        - Unsweetened almond milk: 200 ml
+        - Natural peanut butter: measured portion
+
+        **Estimated nutrition:**
+        - Calories: 254 kcal
+        - Protein: 20 g
+        - Carbohydrates: 30 g
+        - Fat: 6 g
+
+        ### Dinner – Salmon with Sweet Potato and Vegetables
+
+        - Grilled salmon: 150 g
+        - Baked sweet potato: 180 g
+        - Steamed asparagus: 100 g
+        - Mixed green salad: 100 g
+
+        **Estimated nutrition:**
+        - Calories: 544 kcal
+        - Protein: 45 g
+        - Carbohydrates: 55 g
+        - Fat: 16 g
+
+        ### Evening Snack – Greek Yogurt
+
+        - Plain low-fat Greek yogurt: approximately 75 g
+
+        **Estimated nutrition:**
+        - Calories: 87 kcal
+        - Protein: 5 g
+        - Carbohydrates: 10 g
+        - Fat: 3 g
+
+        ## 3. Daily Nutrition Summary
+
+        | Meal | Calories | Protein | Carbs | Fat |
+        |---|---:|---:|---:|---:|
+        | Breakfast | 544 | 35 g | 65 g | 16 g |
+        | Morning snack | 243 | 20 g | 25 g | 7 g |
+        | Lunch | 642 | 45 g | 75 g | 18 g |
+        | Afternoon snack | 254 | 20 g | 30 g | 6 g |
+        | Dinner | 544 | 45 g | 55 g | 16 g |
+        | Evening snack | 87 | 5 g | 10 g | 3 g |
+        | **Daily total** | **2,314** | **170 g** | **260 g** | **66 g** |
+
+        Macronutrient-derived energy: 2,314 kcal. All figures are estimates and should be verified against the actual ingredients, brands, cooking methods and portion weights. Minor rounding differences are acceptable.
+
+        ## 4. Training and Meal Timing
+
+        - **Before training:** Have a carbohydrate-containing snack, such as a banana, if needed to support training energy.
+        - **After training:** Include a protein-rich meal or snack with carbohydrates to support muscle repair and glycogen replenishment.
+        - **Meal distribution:** Distribute protein across the day rather than consuming most of it in one meal.
+        - **Rest days:** Maintain adequate protein and adjust total energy and carbohydrate intake according to training demands and recovery needs.
+
+        ## 5. Food Substitutions
+
+        The plan can accommodate different food preferences without compromising its nutritional objectives.
+
+        | Food category | Suitable alternatives |
+        |---|---|
+        | Lean protein | Chicken breast, turkey, lean pork, eggs, tofu, tempeh |
+        | Fish | Salmon, trout, sardines, tuna |
+        | Dairy | Greek yogurt, cottage cheese, milk, fortified soy alternatives |
+        | Carbohydrates | Brown rice, quinoa, oats, potatoes, sweet potatoes |
+        | Healthy fats | Avocado, olive oil, walnuts, almonds, chia seeds |
+
+        Substitutions should be adjusted for portion size and nutritional equivalence rather than assuming all foods provide identical calories and macronutrients.
+
+        ## 6. Hydration and Recovery
+
+        - Maintain regular fluid intake throughout the day.
+        - Adjust hydration according to exercise duration, environmental temperature and individual sweat losses.
+        - Include adequate fruits and vegetables to provide dietary fibre, vitamins and minerals.
+        - Prioritize sufficient sleep and recovery between demanding training sessions.
+        - Consider electrolyte replacement when prolonged or intense exercise results in substantial sweat losses.
+
+        ## 7. Monitoring and Adjustments
+
+        Evaluate progress using several indicators rather than body weight alone:
+
+        - Weekly average body weight.
+        - Training performance and strength progression.
+        - Energy levels and recovery.
+        - Hunger and dietary adherence.
+        - Changes in body composition, where reliably measured.
+
+        If weight loss is excessive, training performance declines or recovery becomes difficult, reassess energy intake and training demands.
+
+        **Professional guidance:** Individual energy and nutrient requirements vary. A registered sports dietitian can help refine calorie targets, assess nutritional adequacy and ensure that weight-management goals do not compromise athletic performance or health.
         </ideal_output>
         
-        <sample_input>
-        height: 180
-        weight: 80
-        goal: muscle gain
-        restrictions: none
-        </sample_input>
+        The meal plan should be compact, concise, and practical, providing clear guidance for the athlete's daily nutrition.
         
-        <ideal_output>
-        - Daily caloric total: 3000 kcal
-        - Macronutrient breakdown: 40% carbs, 40% protein, 20% fats
-        - Meals:
-            - Breakfast (7:30 AM): Scrambled eggs with spinach and whole grain toast (600 kcal)
-            - Snack (10:00 AM): Greek yogurt with honey and almonds (250 kcal)
-            - Lunch (12:30 PM): Grilled chicken breast with brown rice and broccoli (700 kcal)
-            - Snack (3:30 PM): Protein bar and a banana (300 kcal)
-            - Dinner (6:30 PM): Salmon with quinoa and roasted vegetables (800 kcal)
-        </ideal_output>
-        <sample_input>
-        height: 165
-        weight: 60
-        goal: maintain weight
-        restrictions: vegetarian
-        </sample_input>
-        <ideal_output>
-        - Daily caloric total: 2200 kcal
-        - Macronutrient breakdown: 55% carbs, 25% protein, 20% fats
-        - Meals:
-            - Breakfast (8:00 AM): Greek yogurt parfait with granola and berries (400 kcal)
-            - Snack (10:30 AM): Hummus with carrot and cucumber sticks (200 kcal)
-            - Lunch (1:00 PM): Lentil and vegetable stew with whole grain bread (600 kcal)
-            - Snack (4:00 PM): Mixed nuts and an apple (300 kcal)
-            - Dinner (7:00 PM): Tofu stir-fry with brown rice and vegetables (700 kcal)
-        </ideal_output>
         """
 
         messages = []

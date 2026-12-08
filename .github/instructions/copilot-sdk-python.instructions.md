@@ -17,9 +17,10 @@ The Microsoft Copilot SDK is transitioning from the GitHub Copilot SDK in phases
 
 ## Installation
 
-Always install via pip:
+Always install inside the active Conda environment using pip:
 
 ```bash
+conda activate ai
 pip install github-copilot-sdk
 # or with poetry
 poetry add github-copilot-sdk

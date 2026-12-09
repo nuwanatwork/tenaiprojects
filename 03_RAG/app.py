@@ -7,7 +7,7 @@ import os
 # Set up the ollama server URL
 OLLAMA_SERVER_URL = "http://localhost:11434/api"
 LLM_MODEL = "qwen3.5:4b"
-EMBEDDING_MODEL = "nomic-embed-text:latest" # To convert PDF text to number vectors
+EMBEDDING_MODEL = "nomic-embed-text" # To convert PDF text to number vectors
 
 # Load the PDF file and extract text
 def load_pdf(file_path):
@@ -27,47 +27,48 @@ def split_text(text, chunk_size=1000):
     return chunks
 
 # Create embeddings for the text chunks using the Ollama API
-def get_embeddings(chunks):
-    # embeddings = []
-    # for chunk in chunks:
-    #     response = requests.post(
-    #         f"{OLLAMA_SERVER_URL}/embeddings",
-    #         json={"model": EMBEDDING_MODEL, "input": chunk}
-    #     )
-    #     if response.status_code == 200:
-    #         embedding = response.json().get("embedding")
-    #         embeddings.append(embedding)
-    #     else:
-    #         print(f"Error getting embedding for chunk: {response.text}")
-    # return np.array(embeddings).astype('float32')
-    
+def get_embeddings(texts):
+    if not texts:
+        raise ValueError("Cannot create embeddings for empty input.")
+
     response = requests.post(
-        f"{OLLAMA_SERVER_URL}/embeddings",
-        json={"model": EMBEDDING_MODEL, "input": chunks}
+        f"{OLLAMA_SERVER_URL}/embed",
+        json={"model": EMBEDDING_MODEL, "input": texts}
     )
-    
+    response.raise_for_status()
     data = response.json()
-    
-    if "embeddings" in data:
-        return data["embeddings"]
-    elif "data" in data:
-        return data["data"][0]["embeddings"]
-    else:
-        raise ValueError("Unexpected response format from the Ollama API: {}".format(data))
+
+    embeddings = data.get("embeddings")
+    if not isinstance(embeddings, list) or len(embeddings) != len(texts):
+        raise ValueError(
+            "Unexpected response from the Ollama embedding API: {}".format(data)
+        )
+    if any(not isinstance(embedding, list) or not embedding for embedding in embeddings):
+        raise ValueError(
+            "Ollama returned an empty or invalid embedding: {}".format(data)
+        )
+    return embeddings
 
 # Create Database to save embeddings, so those embeddings will be remembered for future queries
 # and create a FAISS index for L2 distance for fast search
 def create_vector_db(chunks):
-    embeddings = [get_embeddings(chunk) for chunk in chunks]
-    dim = len(embeddings[0])  # Dimension of the embeddings
-    index = faiss.IndexFlatL2(dim)  # Create a FAISS index for L2 distance for fast search
+    embeddings = get_embeddings(chunks)
+    vectors = np.asarray(embeddings, dtype=np.float32)
+    index = faiss.IndexFlatL2(vectors.shape[1])
+    index.add(vectors)
     return index, embeddings
 
 # Search the FAISS index for the most relevant chunks based on the query embedding
 def search(query, index, chunks, top_k=3):
-    query_embedding = get_embeddings([query])[0]  # Get embedding for the query
-    query_embedding = np.array(query_embedding).astype('float32').reshape(1, -1)  # Reshape for FAISS
-    distances, indices = index.search(query_embedding, top_k)  # Search the index
+    if top_k <= 0:
+        raise ValueError("top_k must be greater than zero.")
+    if index.ntotal == 0:
+        raise ValueError("Cannot search an empty vector index.")
+
+    query_embedding = np.asarray(
+        get_embeddings([query])[0], dtype=np.float32
+    ).reshape(1, -1)
+    _, indices = index.search(query_embedding, min(top_k, index.ntotal))
     relevant_chunks = [chunks[i] for i in indices[0]]  # Get the relevant chunks
     return relevant_chunks
     

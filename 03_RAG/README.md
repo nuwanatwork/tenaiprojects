@@ -32,6 +32,32 @@ ollama rm qwen
 
 ?
 
+## Bug Fixing
+The likely issue is an **Ollama endpoint/request mismatch** in `app.py`:
+
+- The code posts to `/api/embeddings` but sends an `input` field.
+
+- The current Ollama [embedding API](https://docs.ollama.com/api/embed) uses `/api/embed` with `input` and returns `embeddings`.
+
+- Your response, `{"embedding": []}`, doesn?t match either response shape that `get_embeddings` handles, so it raises the `ValueError`.
+
+Check that the endpoint and request/response format agree. One quick check is to POST a small string to `http://localhost:11434/api/embed` using model `nomic-embed-text:latest`; you should get a non-empty `embeddings` value. Also confirm the model is available in your Ollama installation.
+
+One related issue to watch after resolving this: `create_vector_db` currently calls `get_embeddings` separately for each chunk, and the code creates a FAISS index but doesn?t add the vectors to it. Those may cause the next problem when you query the index.
+
+?
+
+### I tested the end point on Powershell
+$body = @{ model = "nomic-embed-text:latest" input = "hello world" } | ConvertTo-Json $response = Invoke-RestMethod -Uri "[http://localhost:11434/api/embed](http://localhost:11434/api/embed)" -Method Post -ContentType "application/json" -Body $body $response
+
+I get the response and I checked it with
+
+$response.embeddings[0].Count
+
+The issue the way embeddings were called. I fixed the issue with the help of copilot debugging.
+
+ Updated `app.py` to use Ollama?s `/api/embed` endpoint, validate its response, and add the returned vectors to the FAISS index. Search now limits results to the number of indexed chunks.
+
 ?
 
 ?
